@@ -1,0 +1,2122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reduce instrument data gaps behind data integrity warning letters. Automate instrument data capture so your SOPs rely less on manual file transfers, transcription, and paper printouts.">
+    <title>Phizzle | Reduce Instrument Data Gaps behind Data Integrity Warning Letters</title>
+
+    <!-- Link preview (LinkedIn, Slack, iMessage, email) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Phizzle">
+    <meta property="og:title" content="Phizzle | Reduce Instrument Data Gaps behind Data Integrity Warning Letters">
+    <meta property="og:description" content="Reduce instrument data gaps behind data integrity warning letters. Automate instrument data capture so your SOPs rely less on manual file transfers, transcription, and paper printouts.">
+    <meta property="og:url" content="https://phizzle.com/qa">
+    <meta property="og:image" content="https://res.cloudinary.com/dqiggfeuq/image/upload/c_fill,g_auto,w_1200,h_630,q_auto,f_jpg/v1775508426/iStock-1346675526_kfjubl.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Scientists working at benchtop instruments in a modern lab">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Phizzle | Reduce Instrument Data Gaps behind Data Integrity Warning Letters">
+    <meta name="twitter:description" content="Reduce instrument data gaps behind data integrity warning letters. Automate instrument data capture so your SOPs rely less on manual file transfers, transcription, and paper printouts.">
+    <meta name="twitter:image" content="https://res.cloudinary.com/dqiggfeuq/image/upload/c_fill,g_auto,w_1200,h_630,q_auto,f_jpg/v1775508426/iStock-1346675526_kfjubl.jpg">
+
+
+    <!-- Favicon links -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://res.cloudinary.com/dqiggfeuq/image/upload/v1758738434/Favicon_Phizzle-P_2_mmbtf4.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://res.cloudinary.com/dqiggfeuq/image/upload/v1758738434/Favicon_Phizzle-P_2_mmbtf4.png">
+    <link rel="shortcut icon" href="https://res.cloudinary.com/dqiggfeuq/image/upload/v1758738434/Favicon_Phizzle-P_2_mmbtf4.png">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-41FB3KKW2T"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-41FB3KKW2T');
+    </script>
+
+    <!-- Start of HubSpot Embed Code -->
+    <script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/8070371.js"></script>
+    <!-- End of HubSpot Embed Code -->
+
+    <!-- PostHog: headline A/B test (qa-headline-test) -->
+    <link rel="preconnect" href="https://us.i.posthog.com" crossorigin>
+    <link rel="preconnect" href="https://us-assets.i.posthog.com" crossorigin>
+    <style>.ph-wait .lp-hero h1,.ph-wait .lp-hero h1 + p,.ph-wait .lp-hero .hero-proof{visibility:hidden}.phz-test .lp-hero .hero-proof{display:none}</style>
+    <script>
+    (function () {
+        // Paste your PostHog project API key and host here (PostHog > Settings > Project).
+        var POSTHOG_KEY  = 'phc_kLYmdV6Vqs6gSA3CZctMzC8RfEChSvSw8uT6oDV2YhVN';
+        var POSTHOG_HOST = 'https://us.i.posthog.com'; // EU projects: https://eu.i.posthog.com
+        var FLAG = 'qa-headline-test';
+        var HEADLINES = {
+            control: 'Reduce Instrument Data Gaps behind Data Integrity Warning Letters',
+            test: 'How a Top-5 Pharma Cuts Air Particle Counter Failure Reports by 80%'
+        };
+        var SUBHEADS = {
+            control: 'Automate instrument data capture so your SOPs rely less on manual file transfers, transcription, and paper printouts.',
+            test: 'Automate instrument data capture so your SOPs rely less on manual file transfers, transcription, and paper printouts.'
+        };
+        window.phzHeadlineVariant = 'control';
+        if (POSTHOG_KEY.indexOf('REPLACE') !== -1) return; // no key yet: page shows the control, nothing loads
+        if (location.protocol === 'file:') return;          // a copy opened from your computer: control headline, nothing sent to PostHog
+
+        var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+                      set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+        var root = document.documentElement;
+        var chosen = null;
+        function show() {
+            var h1 = document.querySelector('.lp-hero h1');
+            if (!chosen || !h1) return;            // not ready yet: called again once the headline exists
+            h1.textContent = HEADLINES[chosen];
+            var sub = h1.nextElementSibling;
+            if (sub && sub.tagName === 'P') sub.textContent = SUBHEADS[chosen];
+            root.classList.toggle('phz-test', chosen === 'test');   // the test headline already carries the 80%, so its proof line is hidden
+            root.classList.remove('ph-wait');
+        }
+        window.phzHero = show;                     // the page calls this right after the headline is parsed
+        document.addEventListener('DOMContentLoaded', show);
+        function apply(variant) {
+            if (chosen) return;
+            chosen = window.phzHeadlineVariant = variant === 'test' ? 'test' : 'control';
+            show();
+        }
+
+        // Preview links for the team: ?phtest=test or ?phtest=control shows that version and sends nothing to PostHog.
+        var preview = (location.search.match(/[?&]phtest=(test|control)\b/) || [])[1];
+        if (preview) { apply(preview); return; }
+        // ?phtest on its own gets a real assignment from PostHog, but its visits are never counted (see below).
+        var testVisit = /[?&]phtest\b/.test(location.search) && !/[?&]phtest=live\b/.test(location.search);
+        // ?phtest=live runs the full test and tracking, but tags every event test_traffic = true so it can be
+        // filtered out of the results (PostHog: Settings > Internal and test users).
+        var liveTest = /[?&]phtest=live\b/.test(location.search);
+
+        // Visitors dropped from the test earlier (their headline answer came too late) keep the control and aren't tracked.
+        if (store.get('phz_qa_ht2_state') === 'excluded' && !testVisit && !liveTest) return;
+
+        // New visitors only: a visitor is enrolled on their first visit and keeps their variant after that.
+        // A Google Analytics cookie created more than 30 minutes ago means they've been to the site before: control, not counted.
+        var enrolled = store.get('phz_qa_ht2_state') === 'enrolled';
+        var ga = document.cookie.match(/(?:^|;\s*)_ga=GA\d\.\d\.\d+\.(\d+)/);
+        var returning = !!ga && (Date.now() / 1000 - Number(ga[1])) > 30 * 60;
+        if (!enrolled && returning && !testVisit && !liveTest) return;
+        if (!testVisit) store.set('phz_qa_ht2_state', 'enrolled');
+
+        if (!testVisit) !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+        // Speed: give the visitor a PostHog ID ourselves, so we can ask PostHog for their headline straight away
+        // (one small request) instead of waiting for the PostHog library to download first.
+        var id = store.get('phz_ph_id');
+        if (!id) {
+            id = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+               : 'phz-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 12);
+            store.set('phz_ph_id', id);
+        }
+        // The same ID is used as the visitor ID and the device ID, so PostHog assigns the same headline
+        // whichever of the two the experiment buckets by.
+        // Team test visits (?phtest) never load the PostHog library at all, so nothing is recorded and no
+        // opt-out is left behind in the browser to block later real visits.
+        if (!testVisit) posthog.init(POSTHOG_KEY, { api_host: POSTHOG_HOST, person_profiles: 'identified_only',
+                                    bootstrap: { distinctID: id, isIdentifiedID: false } });
+        if (liveTest) posthog.register({ test_traffic: true });   // persists in this browser, so its later visits stay tagged too
+
+        var lateOrFailed = false;
+        function dropFromTest() {                         // shown the control without PostHog's answer: leave them out entirely
+            lateOrFailed = true;
+            apply('control');
+            if (testVisit) return;
+            store.set('phz_qa_ht2_state', 'excluded');
+            posthog.opt_out_capturing();
+        }
+
+        // Returning test visitors already know their headline: show it instantly.
+        var cached = store.get('phz_qa_ht2_variant');
+        if (cached === 'test' || cached === 'control') {
+            apply(cached);
+        } else {
+            root.classList.add('ph-wait');         // brief hide so a new visitor never sees the headline switch
+            fetch(POSTHOG_HOST + '/flags/?v=2', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify({ token: POSTHOG_KEY, distinct_id: id, $device_id: id }) })
+                .then(function (r) { return r.json(); })
+                .then(function (j) {
+                    if (lateOrFailed) return;          // too late: they've already seen the control and are out of the test
+                    var f = j && j.flags && j.flags[FLAG];
+                    var v = f && f.enabled ? f.variant : 'control';
+                    if (f && f.enabled && !testVisit) store.set('phz_qa_ht2_variant', v);
+                    apply(v);
+                })
+                .catch(function () { if (!chosen) dropFromTest(); });
+            // Never hide the headline longer than 0.9 s. Anyone who hits this limit is left out of the test,
+            // whichever headline PostHog would have given them, so both groups lose slow visitors equally.
+            setTimeout(function () { if (!chosen) dropFromTest(); }, 900);
+        }
+        // Once the library loads it records the exposure for the experiment (same visitor ID, same variant).
+        if (!testVisit) posthog.onFeatureFlags(function () {
+            if (lateOrFailed) return;
+            var v = posthog.getFeatureFlag(FLAG, { send_event: false });
+            if (v !== 'test' && v !== 'control') return;     // experiment not running: nobody is counted
+            if (v === chosen) { store.set('phz_qa_ht2_variant', v); posthog.getFeatureFlag(FLAG); }   // counts this visitor
+            else { store.set('phz_qa_ht2_state', 'excluded'); posthog.opt_out_capturing(); }  // answers disagree: leave them out
+        });
+    })();
+    </script>
+
+    <script>
+    window._hsq = window._hsq || [];
+    window._hsq.push(['setPath', window.location.pathname]);
+    window._hsq.push(['disableFormAutoCollect']);
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html, body { overflow-x: clip; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #353535;
+        }
+
+        /* ===================== NAVIGATION (unchanged) ===================== */
+        nav { background: #30444D; padding: 1rem 0; position: relative; z-index: 100; }
+        .nav-container { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 2rem; }
+        .logo { font-size: 2rem; font-weight: 700; color: #F0F4F5; text-decoration: none; display: flex; align-items: center; gap: 0.5rem; }
+        .nav-links { display: flex; list-style: none; gap: 2.5rem; align-items: center; }
+        .nav-links > li { position: relative; }
+        .nav-links a { color: #F0F4F5; text-decoration: none; font-weight: 500; font-size: 0.95rem; transition: color 0.3s ease; text-transform: uppercase; letter-spacing: 0.5px; display: block; padding: 0.5rem 0; }
+        .nav-links > li > a:hover { color: #636669; }
+        .dropdown { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: #FFFFFF; border-radius: 8px; box-shadow: 0 10px 30px rgba(30, 40, 59, 0.15); min-width: 250px; padding: 1rem 0; opacity: 0; visibility: hidden; transition: all 0.3s ease; margin-top: 0.5rem; border: 1px solid #E8E6DC; }
+        .nav-links > li:hover .dropdown { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
+        .dropdown li { list-style: none; }
+        .dropdown a { color: #353535; padding: 0.75rem 1.5rem; text-transform: none; font-weight: 400; font-size: 0.9rem; letter-spacing: 0; transition: background-color 0.2s ease; border-left: 3px solid transparent; }
+        .dropdown a:hover { background-color: #F0F4F5; color: #436c79; border-left-color: #436c79; }
+        .request-demo { background: #436C79 !important; color: #F0F4F5 !important; padding: 0.5rem 1rem !important; border-radius: 6px !important; transition: background 0.3s ease; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600 !important; font-size: 0.8rem !important; }
+        .request-demo:hover { background: #30444D !important; color: #F0F4F5 !important; }
+
+        .mobile-menu-toggle { display: none; background: none; border: none; color: #F0F4F5; font-size: 1.5rem; cursor: pointer; padding: 0.5rem; }
+        .mobile-menu { position: fixed; top: 0; right: -50vw; width: 50vw; height: 100vh; background: #F0F4F5; padding: 0; transition: right 0.3s ease; z-index: 1000; overflow-y: auto; box-shadow: -5px 0 15px rgba(30, 40, 59, 0.2); }
+        .mobile-menu.active { right: 0; }
+        .mobile-menu-overlay { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(30, 40, 59, 0.5); z-index: 999; opacity: 0; visibility: hidden; transition: all 0.3s ease; }
+        .mobile-menu-overlay.active { opacity: 1; visibility: visible; }
+        .mobile-menu-header { display: flex; justify-content: flex-end; align-items: center; padding: 1rem 1.5rem; border-bottom: 1px solid #929699; background: #FFFFFF; }
+        .mobile-menu-close { background: none; border: none; font-size: 1.8rem; color: #353535; cursor: pointer; padding: 0.5rem; display: flex; align-items: center; justify-content: center; border-radius: 50%; transition: background-color 0.3s ease, color 0.3s ease; min-width: 44px; min-height: 44px; line-height: 1; }
+        .mobile-menu-close:hover { background: #F0F4F5; color: #1E283B; }
+        .mobile-nav-links { list-style: none; padding: 1rem 0 0 0; margin: 0; }
+        .mobile-nav-links > li { border-bottom: 1px solid #929699; }
+        .mobile-nav-links > li:last-child { border-bottom: none; }
+        .mobile-nav-links > li > a { display: flex; justify-content: space-between; align-items: center; color: #353535; text-decoration: none; padding: 1rem 2rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; transition: background-color 0.3s ease; }
+        .mobile-nav-links > li > a:hover { background-color: #F0F4F5; }
+        .mobile-menu .mobile-dropdown { background: #F0F4F5 !important; max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+        .mobile-menu .mobile-dropdown.active { max-height: 500px; }
+        .mobile-menu .mobile-dropdown li { list-style: none; }
+        .mobile-menu .mobile-dropdown a { display: block; color: #353535 !important; text-decoration: none; padding: 0.75rem 3rem; font-weight: 400; text-transform: none; letter-spacing: 0; font-size: 0.9rem; transition: background-color 0.3s ease; }
+        .mobile-menu .mobile-dropdown a:hover { background-color: #F0F4F5 !important; }
+        .mobile-request-demo { display: block; background: #436C79 !important; color: #F0F4F5 !important; padding: 0.75rem 1rem !important; border-radius: 6px !important; text-align: center !important; text-transform: uppercase !important; letter-spacing: 0.5px !important; font-weight: 600 !important; font-size: 0.9rem !important; transition: background 0.3s ease !important; text-decoration: none !important; }
+        .mobile-request-demo:hover { background: #30444D !important; }
+        .dropdown-arrow { transition: transform 0.3s ease; }
+        .dropdown-arrow.rotated { transform: rotate(180deg); }
+
+        /* ===================== SHARED LANDING PAGE STYLES ===================== */
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 2rem; }
+        .container-narrow { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: #1E283B; /* Navy: palette headline color */
+            line-height: 1.2;
+            margin-bottom: 1.25rem;
+        }
+
+        .section-lead {
+            font-size: 1.1rem;
+            color: #353535;
+            max-width: 820px;
+            line-height: 1.7;
+        }
+
+        .eyebrow {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #636669; /* Ink Muted: palette label/metadata color */
+            margin-bottom: 0.75rem;
+        }
+
+        /* Demo CTA (matches site's orange Request-a-Demo treatment) */
+        .demo-cta-wrap {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: flex-start; /* button and caption share the same left edge; the hero adds .center */
+            gap: 0.5rem;
+        }
+        .demo-cta-wrap.center { align-items: center; }
+        /* Case study: button centered under the stat tiles */
+        .proof-cta { margin-top: 2rem; align-items: flex-start; }
+        .proof-cta .demo-cta-sub { text-align: left; }
+        /* Step 3: button under the bullets, left-aligned */
+        .step-cta { margin-top: 1.75rem; align-items: flex-start; }
+        .step-cta .demo-cta-sub { text-align: left; }
+        /* Hero: the demo button always sits on its own line under the 80% line */
+        .hero-text-box .demo-cta-wrap { display: flex; width: 100%; }
+        .demo-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: #436C79; /* Phizzle Teal: the one action color on the page */
+            color: #F0F4F5;
+            padding: 0.85rem 1.6rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            min-height: 44px;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+        .demo-cta:hover { background: #30444D; color: #F0F4F5; transform: translateY(-1px); }
+        .demo-cta:hover .play svg { fill: #F0F4F5; }
+        .demo-cta .play {
+            width: 22px; height: 22px;
+            background: rgba(30, 40, 59, 0.15);
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0;
+        }
+        .demo-cta .play svg { width: 10px; height: 10px; fill: #F0F4F5; margin-left: 2px; }
+        .demo-cta-sub {
+            font-size: 1.1rem;
+            color: #636669;
+            font-weight: 500;
+            letter-spacing: 0.2px;
+        }
+        .on-dark .demo-cta { box-shadow: 0 0 0 2px #F0F4F5; }
+        .on-dark .demo-cta-sub { color: rgba(240, 244, 245, 0.8); }
+        .demo-cta-sub .video-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+        .demo-cta-sub .video-link { color: #4A6FA5; } /* Blue link on light grounds */
+        .on-dark .demo-cta-sub .video-link { color: inherit; }
+        .demo-cta-sub .video-link:hover { color: #436C79; }
+        .on-dark .demo-cta-sub .video-link:hover { color: #F0F4F5; }
+        #demo-request, #demo-video { scroll-margin-top: 1.5rem; }
+        .form-reassure { font-size: 0.95rem; color: #353535; line-height: 1.5; margin: 0.6rem auto 0; max-width: 34ch; text-align: center; }
+        .demo-split #demo-request .form-reassure { font-size: 0.85rem; }
+
+        /* Check bullets (same as homepage product-bullet-list) */
+        .product-bullet-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 1.1rem; }
+        .product-bullet-list li { display: flex; gap: 0.75rem; align-items: flex-start; }
+        .product-bullet-list li .bullet-icon { flex-shrink: 0; width: 22px; height: 22px; background: #007B82; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
+        .product-bullet-list li .bullet-icon svg { width: 12px; height: 12px; }
+        .product-bullet-list li .bullet-text { font-size: 1.02rem; color: #353535; line-height: 1.6; }
+
+        /* ===================== HERO ===================== */
+        .lp-hero {
+            background: linear-gradient(rgba(48,68,77,0.78), rgba(48,68,77,0.78)), url('https://res.cloudinary.com/dqiggfeuq/image/upload/q_auto/f_auto/v1775508426/iStock-1346675526_kfjubl.jpg');
+            background-size: cover;
+            background-position: center;
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 5rem 0;
+        }
+        .lp-hero .hero-container {
+            max-width: 1100px; margin: 0 auto; padding: 0 2rem; width: 100%;
+            text-align: center;
+        }
+        .hero-text-box h1 {
+            font-size: 3.25rem;
+            font-weight: 700;
+            color: #F0F4F5;
+            line-height: 1.2;
+            text-shadow: 0 2px 12px rgba(30, 40, 59, 0.35);
+            margin-bottom: 1.25rem;
+        }
+        .hero-text-box p {
+            font-size: 1.45rem;
+            font-weight: 500;
+            color: #F0F4F5;
+            text-shadow: 0 1px 8px rgba(30, 40, 59, 0.35);
+            line-height: 1.6;
+            max-width: 820px;
+            margin: 0 auto 2rem auto;
+        }
+
+        .hero-text-box p.hero-proof {
+            display: inline-block;
+            font-size: 1.25rem;
+            color: #F0F4F5;
+            background: #1E283B; /* Navy: Amber and Light Teal stay readable whatever the photo behind it */
+            border: 1px solid rgba(240, 244, 245, 0.25);
+            border-radius: 28px;
+            padding: 0.75rem 2rem;
+            line-height: 1.5;
+            margin: -0.75rem auto 2rem auto;
+            max-width: 36em;
+            text-wrap: balance; /* even line lengths when the proof line wraps */
+        }
+        .hero-text-box p.hero-proof strong { color: #E8A020; }
+        .hero-text-box p.hero-proof .nb { white-space: nowrap; }
+        @media (max-width: 860px) { .hero-text-box p.hero-proof .proof-br { display: none; } }
+
+        /* ===================== PARTNER CAROUSEL (from homepage) ===================== */
+        .partner-strip { background: #F0F4F5; padding: 3rem 0; overflow: hidden; white-space: nowrap; position: relative; width: 100%; }
+        .partner-carousel-track { display: inline-flex; animation: scroll 40s linear infinite; }
+        .partner-logo-item { flex: 0 0 auto; height: 96px; width: 240px; margin: 0 2rem; display: flex; align-items: center; justify-content: center; background: #FFFFFF; border-radius: 8px; box-shadow: 0 2px 8px rgba(30, 40, 59, 0.06); border: 1px solid #E8E6DC; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .partner-logo-item:hover { transform: translateY(-4px); box-shadow: 0 6px 20px rgba(30, 40, 59, 0.12); }
+        .partner-logo-item img { max-height: 72px; max-width: 192px; object-fit: contain; }
+        @keyframes scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+        /* ===================== PROBLEM ===================== */
+        .problem-section { background: #FFFFFF; padding: 5rem 0; }
+        .gap-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        .gap-card {
+            background: #FFFFFF;
+            border: 1px solid #E8E6DC;
+            border-top: 4px solid #007B82;
+            border-radius: 12px;
+            padding: 2rem 1.75rem;
+            box-shadow: 0 4px 16px rgba(30, 40, 59, 0.07);
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .gap-num {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #636669;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .gap-icon {
+            width: 52px; height: 52px;
+            border-radius: 50%;
+            background: #F0F4F5;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .gap-icon svg { width: 26px; height: 26px; stroke: #007B82; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        .gap-head { display: flex; align-items: center; gap: 1rem; }
+        .gap-icon { flex-shrink: 0; }
+        .gap-card h3 { font-size: 1.15rem; font-weight: 600; color: #1E283B; line-height: 1.35; text-wrap: balance; }
+        .gap-count { font-size: 0.9rem; font-weight: 600; color: #636669; }
+        /* Align the date with the card text: icon in its own column, date and heading share the text column */
+        .gap-card { display: grid; grid-template-columns: auto 1fr; column-gap: 1rem; row-gap: 0.5rem; align-content: start; }
+        .gap-card .gap-head { display: contents; }
+        .gap-card .gap-icon { grid-column: 1; grid-row: 1 / span 2; align-self: center; }
+        .gap-card .gap-num { grid-column: 2; grid-row: 1; letter-spacing: 0.5px; white-space: nowrap; }
+        .gap-card h3 { grid-column: 2; grid-row: 2; }
+
+        .fda-quote {
+            background: #F0F4F5;
+            border-left: 5px solid #007B82;
+            border-radius: 0 12px 12px 0;
+            padding: 2rem 2.5rem;
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 1.5rem;
+            align-items: center;
+        }
+        .fda-quote .quote-mark {
+            font-size: 4.5rem;
+            line-height: 1;
+            color: #007B82;
+            font-weight: 800;
+            font-family: Georgia, serif;
+        }
+        .fda-quote p { font-size: 1.25rem; color: #1E283B; line-height: 1.55; }
+        .fda-quote p strong, .fda-quote p em { color: #007B82; }
+
+        .note-ref { font-size: 0.65em; line-height: 0; margin-left: 0.1em; color: #007B82; font-weight: 700; }
+        .endnotes { background: #FFFFFF; padding: 2rem 0; border-top: 1px solid #E8E6DC; }
+        .endnotes h2 { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #636669; margin-bottom: 0.5rem; }
+        .endnotes ol { padding-left: 1.1rem; margin: 0; }
+        .notes-toggle summary { display: flex; align-items: center; gap: 0.75rem; cursor: pointer; list-style: none; min-height: 44px; }
+        .notes-toggle summary::-webkit-details-marker { display: none; }
+        .notes-toggle summary h2 { margin-bottom: 0 !important; }
+        .notes-toggle summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid #929699; border-bottom: 2px solid #929699; transform: rotate(45deg); margin-top: -3px; transition: transform 0.2s ease; }
+        .notes-toggle[open] summary::after { transform: rotate(-135deg); margin-top: 3px; }
+        .notes-toggle .notes-hint { font-size: 0.75rem; color: #636669; text-decoration: underline; text-underline-offset: 2px; }
+        .notes-toggle[open] .notes-hint { display: none; }
+        .notes-toggle summary:focus-visible { outline: 2px solid #436C79; outline-offset: 4px; border-radius: 4px; }
+        .notes-toggle ol { margin-top: 0.5rem; }
+        .note-ref a { color: inherit; text-decoration: none; }
+        .note-ref a:hover { text-decoration: underline; }
+        .endnotes li { font-size: 0.75rem; color: #636669; line-height: 1.6; max-width: 1100px; }
+        .endnotes li a { color: #4A6FA5; } /* Blue: the palette's link color */
+
+        /* ===================== SOLUTION ===================== */
+        .solution-section { background: #F0F4F5; padding: 5rem 0; }
+        .solution-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .solution-grid .section-lead { color: #353535; margin-bottom: 2rem; }
+        .solution-grid img { width: 100%; height: auto; max-height: 480px; object-fit: contain; display: block; }
+
+        /* ===================== PROOF / CASE STUDY ===================== */
+        .proof-section { background: #30444D; padding: 5rem 0; color: #F0F4F5; }
+        .proof-section .eyebrow { color: #F0F4F5; } /* Light Teal on Slate Green */
+        .proof-section h2 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            line-height: 1.3;
+            color: #F0F4F5;
+            max-width: none;
+            margin-bottom: 3rem;
+        }
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+        .stat {
+            background: rgba(240, 244, 245, 0.06);
+            border: 1px solid rgba(240, 244, 245, 0.15);
+            border-radius: 12px;
+            padding: 1.75rem 1.5rem;
+        }
+        .stat-value { font-size: 2.6rem; font-weight: 800; color: #E8A020; line-height: 1.1; margin-bottom: 0.5rem; }
+        .stat-label { font-size: 0.95rem; color: #F0F4F5; line-height: 1.5; }
+        .proof-body {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        .proof-body h3 { font-size: 1.1rem; font-weight: 600; color: #F0F4F5; margin-bottom: 1.25rem; }
+        .proof-section .product-bullet-list li .bullet-icon { background: #E8A020; }
+        .proof-section .product-bullet-list li .bullet-icon polyline { stroke: #30444D; }
+        .proof-section .product-bullet-list li .bullet-text { color: #F0F4F5; }
+        .zero-card {
+            background: linear-gradient(to left, #F0F4F5, #436C79, #436C79);
+            color: #1E283B;
+            border-radius: 12px;
+            padding: 2rem;
+        }
+        .zero-card .zero { font-size: 3.5rem; font-weight: 800; color: #30444D; line-height: 1; margin-bottom: 0.75rem; }
+        .zero-card p { font-size: 1.05rem; font-weight: 600; color: #30444D; line-height: 1.5; }
+        .zero-card a { color: #30444D; font-weight: 700; text-decoration: underline; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.5px; }
+
+        /* ===================== 3 STEPS ===================== */
+        .steps-section { background: #FFFFFF; padding: 5rem 0 0 0; }
+        .steps-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+        .steps-header .section-title { margin-bottom: 0; }
+        .steps-overview { margin: 0 auto 3rem auto; max-width: 1336px; }
+        .steps-overview-cta { display: flex; justify-content: flex-start; margin-top: 0; }
+        .steps-overview img { width: 100%; height: auto; aspect-ratio: 4 / 1; object-fit: cover; object-position: 50% 50%; display: block; border-radius: 12px; }
+        .step-band { padding: 5rem 4rem; }
+        .step-band.tint { background: #F0F4F5; }
+        .step-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .step-row.reverse .step-media { order: 2; }
+        .step-row.reverse .step-copy { order: 1; }
+        .step-media img { width: auto; max-width: 100%; height: auto; max-height: 420px; border-radius: 12px; display: block; margin: 0 auto; } /* sized to the photo itself so the rounded corners show */
+        .step-media img.cover { object-fit: cover; }
+        /* Photos with width/height attributes reserve their space before they load (no layout shift); same size as before: capped at 420px tall */
+        .step-media img[height] { width: min(100%, calc(420px * var(--ar))); height: auto; aspect-ratio: var(--ar); max-height: none; }
+        .step-label { display: flex; align-items: center; gap: 0.9rem; margin-bottom: 1rem; }
+        .step-badge {
+            background: #1E283B; color: #F0F4F5;
+            width: 44px; height: 44px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.2rem; font-weight: 700; flex-shrink: 0;
+        }
+        .step-copy h3 { font-size: 2.2rem; font-weight: 700; color: #1E283B; line-height: 1.2; }
+        .step-copy .step-intro { font-size: 1.1rem; color: #1E283B; font-weight: 500; line-height: 1.6; margin-bottom: 1.75rem; }
+
+
+        /* Instrument carousel (from homepage hero slide 3) */
+        .inst-panel {
+            background: #30444D;
+            border-radius: 12px;
+            width: 100%;
+            height: 420px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 0.75rem;
+        }
+        .step-media { min-width: 0; display: flex; align-items: center; justify-content: center; }
+        .inst-lane { width: 100%; overflow: hidden; white-space: nowrap; }
+        .inst-row { display: inline-flex; gap: 0.75rem; }
+        .inst-item {
+            flex: 0 0 auto;
+            width: 112px; height: 80px;
+            background: rgba(240, 244, 245, 0.08);
+            border-radius: 10px;
+            border: 1px solid rgba(240, 244, 245, 0.15);
+            display: flex; align-items: center; justify-content: center;
+            padding: 0.6rem;
+        }
+        .inst-item img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        .inst-left { animation: inst-scroll-left 30s linear infinite; }
+        .inst-right { animation: inst-scroll-right 30s linear infinite; }
+        @keyframes inst-scroll-left { 0% { transform: translateX(0); } 100% { transform: translateX(-33.33%); } }
+        @keyframes inst-scroll-right { 0% { transform: translateX(-33.33%); } 100% { transform: translateX(0); } }
+
+        /* ===================== FINAL CTA (matches homepage Request a Demo block) ===================== */
+        .final-cta { background: #F0F4F5; padding: 0 0 4rem 0; }
+        .steps-section .step-band:last-child { padding-bottom: 2.5rem; }
+        .final-cta-card {
+            background: #FFFFFF;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(30, 40, 59, 0.08);
+            border: 1px solid #E8E6DC;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        .final-cta-card h2 { font-size: 2.2rem; font-weight: 600; color: #1E283B; line-height: 1.2; margin-bottom: 1.25rem; }
+        .final-cta-card p { font-size: 1rem; color: #353535; line-height: 1.6; margin-bottom: 1.75rem; }
+        .final-cta-card img { width: 100%; height: 300px; object-fit: cover; border-radius: 12px; }
+
+        /* ===================== FOOTER (unchanged) ===================== */
+        .footer { background: #1E283B; color: #F0F4F5; padding: 1.5rem 0; }
+        .footer-container { max-width: 1400px; margin: 0 auto; padding: 0 2rem; }
+        .footer-content { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 2fr; gap: 3rem; margin-bottom: 3rem; }
+        .footer-brand h3 { font-size: 1.8rem; font-weight: 700; color: #F0F4F5; margin-bottom: 1rem; display: flex; align-items: center; }
+        .footer-brand p { color: #9EA2A5; line-height: 1.6; margin-bottom: 1.5rem; max-width: 300px; }
+        .footer-section h4 { font-size: 1.1rem; font-weight: 600; color: #F0F4F5; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 0.5px; }
+        .footer-section ul { list-style: none; }
+        .footer-section ul li { margin-bottom: 0.5rem; }
+        .footer-section ul li a { color: #9EA2A5; text-decoration: none; transition: color 0.3s ease; font-size: 0.9rem; min-height: 44px; display: inline-block; padding: 0.25rem 0; }
+        .footer-section ul li a:hover { color: #F0F4F5; }
+        .email-signup { margin-top: 0; }
+        .email-signup h5 { font-size: 1.1rem; font-weight: 600; color: #F0F4F5; margin-bottom: 0.75rem; text-transform: uppercase; letter-spacing: 0.5px; }
+        .email-form { display: flex; gap: 0.5rem; margin-top: 0.75rem; flex-direction: column; }
+        .email-input { width: 100%; padding: 0.75rem; border: 1px solid #929699; border-radius: 6px; background: #353535; color: #F0F4F5; font-size: 0.9rem; transition: border-color 0.3s ease; margin-bottom: 0.5rem; min-height: 44px; }
+        .email-input::placeholder { color: #636669; }
+        .email-input:focus { outline: none; border-color: #436c79; }
+        .email-submit { width: 100%; padding: 0.75rem 1.25rem; background: #436c79; color: #F0F4F5; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; transition: background 0.3s ease; font-size: 0.9rem; min-height: 44px; }
+        .email-submit:hover { background: #30444d; }
+        .social-links { display: flex; gap: 1rem; margin-top: 1rem; }
+        .social-link { width: 50px; height: 50px; background: transparent; border: 2px solid #929699; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #9EA2A5; text-decoration: none; transition: all 0.3s ease; font-size: 1.4rem; }
+        .social-link:hover { transform: translateY(-2px); }
+        .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .footer-bottom p { color: #9EA2A5; font-size: 0.9rem; }
+        .footer-bottom-links { display: flex; gap: 2rem; }
+        .footer-bottom-links a { color: #9EA2A5; text-decoration: none; font-size: 0.9rem; transition: color 0.3s ease; min-height: 44px; display: inline-flex; align-items: center; }
+        .footer-bottom-links a:hover { color: #F0F4F5; }
+
+        .grecaptcha-badge { visibility: hidden; }
+
+        /* ===================== SCROLL REVEAL (from homepage) ===================== */
+        /* No scroll-in animations: everything is visible as the page scrolls */
+        .reveal, .reveal-left, .reveal-right { opacity: 1; transform: none; transition: none; }
+
+        /* ===================== NAV BREAKPOINTS (unchanged) ===================== */
+        @media (max-width: 1600px) { .nav-container { padding: 0 1.5rem; } }
+        @media (max-width: 1500px) and (min-width: 1351px) { .nav-links { gap: 2rem; } .nav-links a { font-size: 0.9rem; } }
+        @media (max-width: 1350px) and (min-width: 1301px) { .nav-links { gap: 1.8rem; } .nav-links a { font-size: 0.9rem; letter-spacing: 0.4px; } .request-demo { padding: 0.45rem 0.9rem !important; font-size: 0.75rem !important; } }
+        @media (max-width: 1300px) and (min-width: 1201px) { .nav-links { gap: 1.6rem; } .nav-links a { font-size: 0.87rem; letter-spacing: 0.35px; } .request-demo { padding: 0.42rem 0.85rem !important; font-size: 0.72rem !important; } }
+        @media (max-width: 1200px) and (min-width: 1101px) { .nav-links { gap: 1.4rem; } .nav-links a { font-size: 0.84rem; letter-spacing: 0.3px; } .request-demo { padding: 0.4rem 0.8rem !important; font-size: 0.7rem !important; } .logo { font-size: 1.9rem; } .logo img { height: 30px; } }
+        @media (max-width: 1100px) and (min-width: 1026px) { .nav-links { gap: 1.2rem; } .nav-links a { font-size: 0.8rem; letter-spacing: 0.2px; padding: 0.4rem 0; } .request-demo { padding: 0.35rem 0.7rem !important; font-size: 0.65rem !important; letter-spacing: 0.2px !important; } .logo { font-size: 1.8rem; } .logo img { height: 28px; } .dropdown { min-width: 200px; padding: 0.7rem 0; } .dropdown a { padding: 0.5rem 1rem; font-size: 0.8rem; } }
+
+        @media (max-width: 1025px) {
+            .nav-links { display: none; }
+            .mobile-menu-toggle { display: block; }
+            .logo { font-size: 1.6rem; }
+            .logo img { height: 24px; }
+            .footer-content { grid-template-columns: 1fr 1fr; gap: 2rem; }
+            .footer-brand { grid-column: 1 / -1; }
+            .email-signup { grid-column: 1 / -1; margin-top: 2rem; }
+            .partner-logo-item { width: 180px; margin: 0 1rem; }
+
+            .gap-grid { grid-template-columns: 1fr; }
+            .solution-grid, .proof-body, .final-cta-card { grid-template-columns: 1fr; gap: 2.5rem; }
+            
+            .step-band { padding: 3.5rem 2rem; }
+            .step-row, .step-row.reverse { grid-template-columns: 1fr; gap: 2rem; }
+            .step-row.reverse .step-media, .step-row.reverse .step-copy { order: unset; }
+            .step-media img { max-height: 260px; }
+            .step-media img[height] { width: min(100%, calc(260px * var(--ar))); max-height: none; }
+            .inst-panel { height: 260px; gap: 0.5rem; }
+            .inst-row { gap: 0.5rem; }
+            .inst-item { width: 76px; height: 54px; padding: 0.35rem; border-radius: 8px; }
+        }
+
+        @media (max-width: 768px) {
+            .logo img { height: 28px; }
+            .hero-text-box h1 { font-size: 2.2rem; }
+            .hero-text-box p { font-size: 1.15rem; }
+            .hero-text-box p.hero-proof { font-size: 1.05rem; border-radius: 18px; padding: 0.8rem 1.25rem; }
+            .section-title { font-size: 1.8rem; }
+            .proof-section h2 { font-size: 1.6rem; }
+            .step-copy h3 { font-size: 1.6rem; }
+            .fda-quote { grid-template-columns: 1fr; padding: 1.75rem; gap: 0.5rem; }
+            .fda-quote .quote-mark { font-size: 3rem; }
+            .fda-quote p { font-size: 1.1rem; }
+            .final-cta-card { padding: 2rem; }
+            .final-cta-card h2 { font-size: 1.7rem; }
+            .final-cta-card img { height: 220px; }
+            .footer-content { grid-template-columns: 1fr; gap: 2rem; }
+            .footer-bottom { flex-direction: column; text-align: center; gap: 1rem; }
+            .footer-bottom-links { gap: 1rem; }
+            .social-link { width: 44px; height: 44px; font-size: 1.2rem; }
+            .partner-logo-item { width: 144px; height: 72px; margin: 0 0.5rem; }
+            .partner-logo-item img { max-height: 48px; max-width: 120px; }
+            .product-bullet-list li .bullet-text { font-size: 0.95rem; }
+        }
+
+        @media (max-width: 480px) {
+            .nav-container { padding: 0 1rem; }
+            .container, .container-narrow, .lp-hero .hero-container { padding: 0 1rem; }
+            .lp-hero { padding: 3rem 0; min-height: auto; }
+            .hero-text-box h1 { font-size: 1.85rem; }
+            .stat-grid { grid-template-columns: 1fr; gap: 0.75rem; }
+            .stat { padding: 1.1rem 0.9rem; }
+            .stat-value { font-size: 1.8rem; }
+            .stat-label { font-size: 0.85rem; }
+            .step-band { padding: 3rem 1rem; }
+            .demo-cta { font-size: 0.82rem; padding: 0.8rem 1.2rem; }
+            .partner-logo-item { width: 120px; height: 60px; }
+            .partner-logo-item img { max-height: 36px; max-width: 96px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal, .reveal-left, .reveal-right { transition: none; opacity: 1; transform: none; }
+            .partner-carousel-track, .inst-left, .inst-right { animation: none; }
+        }
+        /* ===================== 90-SECOND DEMO (from demo-video.html) ===================== */
+        html { scroll-behavior: smooth; }
+        .video-hero {
+            background: linear-gradient(rgba(48,68,77,0.78), rgba(48,68,77,0.78)), url('https://res.cloudinary.com/dqiggfeuq/image/upload/q_auto/f_auto/v1775508426/iStock-1346675526_kfjubl.jpg');
+            background-size: cover; background-position: center;
+            padding: 4.5rem 0;
+        }
+        .video-container { max-width: 1320px; margin: 0 auto; padding: 0 2rem; text-align: center; }
+        .vd-eyebrow { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #F0F4F5; margin-bottom: 0.75rem; }
+        .video-hero h2 { font-size: 2.5rem; font-weight: 700; color: #F0F4F5; line-height: 1.2; margin-bottom: 2.5rem; text-shadow: 0 2px 12px rgba(30, 40, 59, 0.35); }
+        .player { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #30444D; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 50px rgba(30, 40, 59, 0.4); border: 1px solid rgba(240, 244, 245, 0.15); }
+        .player video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; background: #30444D; }
+        .thumb { position: absolute; inset: 0; border: none; padding: 0; margin: 0; background: #30444D; cursor: pointer; display: block; width: 100%; height: 100%; font-family: inherit; }
+        .thumb video { pointer-events: none; object-fit: cover; }
+        .thumb::after { content: ""; position: absolute; inset: 0; background: rgba(48,68,77,0.35); transition: background 0.3s ease; }
+        .thumb:hover::after { background: rgba(48,68,77,0.2); }
+        .thumb-overlay { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; }
+        .play-circle { width: 96px; height: 96px; border-radius: 50%; background: #436C79; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 30px rgba(30, 40, 59, 0.35); transition: transform 0.2s ease, background 0.3s ease; }
+        .thumb:hover .play-circle { transform: scale(1.06); background: #30444D; }
+        .play-circle svg { width: 34px; height: 34px; fill: #F0F4F5; margin-left: 6px; }
+        .thumb-label { color: #F0F4F5; font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; text-shadow: 0 1px 8px rgba(30, 40, 59, 0.5); }
+        .thumb.hidden { display: none; }
+        /* Video and form side by side; the video gets most of the width, the form is a narrow single column */
+        .demo-split { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 1.75rem; align-items: stretch; text-align: left; }
+        /* Same height for both: the video box fills its column, the form card fills its column */
+        .demo-split-video { display: block; }
+        .demo-split-video .player { height: auto; aspect-ratio: 16 / 9; } /* always 16:9, so the form never stretches (zooms) the video */
+        .demo-split { align-items: center; }
+        .demo-split .demo-split-form { align-self: stretch; }
+        .demo-split-video .player video { object-fit: contain; }
+        .demo-split-video .thumb video { object-fit: cover; }
+        .demo-split .demo-split-form { display: flex; }
+        .demo-split #demo-request .form-section { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+        .demo-split-video, .demo-split-form { min-width: 0; }
+        .demo-split #demo-request .form-section { padding: 1.1rem 1.25rem; border: 0; border-radius: 14px; }
+        .demo-split #demo-request .form-header { margin-bottom: 1.1rem; }
+        .demo-split #demo-request .form-header h2 { font-size: 1.2rem; margin-bottom: 0; text-shadow: none; text-wrap: balance; }
+        .demo-split #demo-request .demo-form { gap: 0.5rem; }
+        .demo-split #demo-request .form-row { grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+        .demo-split #demo-request label { font-size: 0.82rem; margin-bottom: 0.2rem; }
+        .demo-split #demo-request input, .demo-split #demo-request textarea { font-size: 0.95rem; padding: 0.45rem 0.75rem; min-height: 38px; }
+        .demo-split #demo-request textarea { min-height: 48px; }
+        .demo-split #demo-request .privacy-section { padding: 0.45rem 0.7rem; }
+        .demo-split #demo-request .consent-text { font-size: 0.75rem; }
+        .demo-split #demo-request .submit-btn { width: 100%; min-width: 0; font-size: 0.9rem; padding: 0.7rem 1rem; }
+        @media (max-width: 1360px) { .demo-split { grid-template-columns: 1fr; } .demo-split-video .player { height: auto; } .demo-split #demo-request .form-section { max-width: 420px; margin: 0 auto; flex: 0 1 420px; } .demo-split .demo-split-form { justify-content: center; } }
+        .demo-split #demo-request .demo-form, .demo-split #demo-request .form-row, .demo-split #demo-request .form-group { min-width: 0; }
+        #demo-request input, #demo-request textarea { width: 100%; min-width: 0; box-sizing: border-box; }
+        #demo-request input[type="checkbox"] { width: 18px; }
+        @media (max-width: 1000px) { .demo-split { grid-template-columns: 1fr; } #demo-request .form-section { max-width: 640px; margin: 0 auto; } }
+        #demoVideo { visibility: hidden; }
+        #demoVideo.active { visibility: visible; }
+
+        .next-step { background: #F0F4F5; padding: 4rem 0; }
+        .next-card { background: #FFFFFF; padding: 3rem; border-radius: 20px; box-shadow: 0 4px 20px rgba(30, 40, 59, 0.08); border: 1px solid #E8E6DC; max-width: 1000px; margin: 0 2rem; text-align: center; }
+        @media (min-width: 1064px) { .next-card { margin: 0 auto; } }
+        .next-card h2 { font-size: 2.2rem; font-weight: 600; color: #1E283B; line-height: 1.2; margin-bottom: 1rem; }
+        .next-card p { font-size: 1.1rem; color: #353535; line-height: 1.6; max-width: 640px; margin: 0 auto 2rem auto; }
+        .cta-row { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+        .btn-primary { display: inline-flex; align-items: center; justify-content: center; padding: 0.85rem 1.6rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.5px; min-height: 44px; font-family: inherit; cursor: pointer; transition: background 0.3s ease, color 0.3s ease, transform 0.2s ease; background: #436C79; color: #F0F4F5; border: none; }
+        .btn-primary:hover { background: #30444D; color: #F0F4F5; transform: translateY(-1px); }
+
+        .end-modal { position: fixed; inset: 0; z-index: 2000; background: rgba(30, 40, 59, 0.75); display: flex; align-items: center; justify-content: center; padding: 1.5rem; opacity: 0; visibility: hidden; transition: opacity 0.3s ease, visibility 0.3s ease; }
+        .end-modal.active { opacity: 1; visibility: visible; }
+        .end-card { position: relative; background: #FFFFFF; border-radius: 20px; border-top: 6px solid #1E283B; box-shadow: 0 20px 60px rgba(30, 40, 59, 0.35); max-width: 560px; width: 100%; padding: 3rem 2.5rem 2.5rem; text-align: center; transform: translateY(16px); transition: transform 0.3s ease; }
+        .end-modal.active .end-card { transform: translateY(0); }
+        .end-close { position: absolute; top: 0.5rem; right: 0.5rem; background: none; border: none; cursor: pointer; font-size: 1.8rem; line-height: 1; color: #353535; min-width: 44px; min-height: 44px; border-radius: 50%; transition: background 0.2s ease, color 0.2s ease; }
+        .end-close:hover { background: #F0F4F5; color: #1E283B; }
+        .end-card h2 { font-size: 1.9rem; font-weight: 600; color: #1E283B; line-height: 1.2; margin-bottom: 0.9rem; }
+        .end-card p { font-size: 1.05rem; color: #353535; line-height: 1.6; margin-bottom: 1.75rem; }
+        @media (max-width: 768px) {
+            .video-hero { padding: 3rem 0; }
+            .video-hero h2 { font-size: 1.85rem; margin-bottom: 1.75rem; }
+            .next-card h2 { font-size: 1.7rem; }
+            .next-card { padding: 2rem; }
+            .play-circle { width: 72px; height: 72px; }
+            .play-circle svg { width: 26px; height: 26px; margin-left: 4px; }
+            .thumb-label { font-size: 0.85rem; }
+        }
+        @media (max-width: 480px) {
+            .video-container { padding: 0 1rem; }
+            .next-card { margin: 0 1rem; padding: 1.5rem; }
+            .video-hero h2 { font-size: 1.55rem; }
+            .btn-primary { width: 100%; }
+            .end-card { padding: 2.5rem 1.5rem 1.75rem; }
+            .end-card h2 { font-size: 1.5rem; }
+        }
+
+        /* ===================== REQUEST A DEMO FORM (from request-demo.html, scoped to this section) ===================== */
+        #demo-request .form-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        #demo-request /* Form Section */
+        .form-section {
+            background: #FFFFFF;
+            padding: 1.5rem 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(30, 40, 59, 0.08);
+            border: 1px solid #E8E6DC;
+        }
+        #demo-request .form-header {
+            text-align: center;
+            margin-bottom: 1.25rem;
+        }
+        #demo-request .form-header h1 {
+            font-size: 2.1rem;
+            font-weight: 600;
+            color: #1E283B;
+            line-height: 1.2;
+            margin-bottom: 0.35rem;
+        }
+        #demo-request /* Form Styles */
+        .demo-form {
+            display: grid;
+            gap: 0.9rem;
+        }
+        #demo-request .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.9rem 1rem;
+        }
+        #demo-request .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+        #demo-request .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+        #demo-request label {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #353535;
+            margin-bottom: 0.3rem;
+        }
+        #demo-request .required {
+            color: #1E283B; /* Navy */
+        }
+        #demo-request .optional-tag {
+            font-weight: 400;
+            color: #636669;
+        }
+        #demo-request .required-note {
+            font-size: 0.85rem;
+            color: #636669;
+        }
+        #demo-request input,
+        #demo-request textarea,
+        #demo-request select {
+            padding: 0.6rem 0.85rem;
+            border: 1.5px solid #E8E6DC;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+            background: #FFFFFF;
+            color: #353535;
+            min-height: 44px;
+        }
+        #demo-request input:focus,
+        #demo-request textarea:focus,
+        #demo-request select:focus {
+            outline: none;
+            border-color: #436c79;
+            box-shadow: 0 0 0 3px rgba(67, 108, 121, 0.18);
+        }
+        #demo-request textarea {
+            resize: vertical;
+            min-height: 90px;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-weight: 400;
+        }
+        #demo-request /* Highlight empty required fields after a failed submit attempt */
+        .demo-form.show-errors input:invalid,
+        #demo-request .demo-form.show-errors textarea:invalid,
+        #demo-request .demo-form.show-errors select:invalid {
+            border-color: #1E283B;
+        }
+        #demo-request .demo-form.show-errors input:invalid:focus,
+        #demo-request .demo-form.show-errors textarea:invalid:focus,
+        #demo-request .demo-form.show-errors select:invalid:focus {
+            box-shadow: 0 0 0 3px rgba(30, 40, 59, 0.15);
+        }
+        #demo-request /* Date input font styling to match page */
+        input[type="date"] {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-weight: 400;
+        }
+        #demo-request input[type="date"]::-webkit-datetime-edit {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            font-weight: 400;
+            color: #636669;
+        }
+        #demo-request /* Style default date input placeholder text */
+        input[type="date"]::-webkit-datetime-edit-text {
+            color: #636669;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        #demo-request input[type="date"]::-webkit-datetime-edit-month-field {
+            color: #636669;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        #demo-request input[type="date"]::-webkit-datetime-edit-day-field {
+            color: #636669;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        #demo-request input[type="date"]::-webkit-datetime-edit-year-field {
+            color: #636669;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        #demo-request /* Show darker text when focused or has value */
+        input[type="date"]:focus::-webkit-datetime-edit-text,
+        #demo-request input[type="date"]:valid::-webkit-datetime-edit-text {
+            color: #353535;
+        }
+        #demo-request input[type="date"]:focus::-webkit-datetime-edit-month-field,
+        #demo-request input[type="date"]:valid::-webkit-datetime-edit-month-field {
+            color: #353535;
+        }
+        #demo-request input[type="date"]:focus::-webkit-datetime-edit-day-field,
+        #demo-request input[type="date"]:valid::-webkit-datetime-edit-day-field {
+            color: #353535;
+        }
+        #demo-request input[type="date"]:focus::-webkit-datetime-edit-year-field,
+        #demo-request input[type="date"]:valid::-webkit-datetime-edit-year-field {
+            color: #353535;
+        }
+        #demo-request /* Privacy Section */
+        .privacy-section {
+            background: #F0F4F5;
+            padding: 0.75rem 0.9rem;
+            border-radius: 10px;
+            border: 1px solid #E8E6DC;
+            margin: 0.1rem 0 0;
+        }
+        #demo-request .privacy-text {
+            font-size: 0.85rem;
+            color: #636669;
+            line-height: 1.4;
+            margin-bottom: 0.5rem;
+        }
+        #demo-request .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+            margin-bottom: 0.35rem;
+        }
+        #demo-request input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            min-height: 0;
+            padding: 0;
+            margin: 0.1rem 0 0;
+            flex-shrink: 0;
+            cursor: pointer;
+        }
+        #demo-request .checkbox-label {
+            font-size: 0.85rem;
+            color: #353535;
+            line-height: 1.4;
+            font-weight: 400;
+            margin: 0;
+            cursor: pointer;
+        }
+        #demo-request .privacy-link {
+            color: #4A6FA5;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        #demo-request .privacy-link:hover {
+            text-decoration: underline;
+        }
+        #demo-request .consent-text {
+            font-size: 0.85rem;
+            color: #636669;
+            line-height: 1.4;
+            margin-top: 0;
+        }
+        #demo-request /* Demo date calendar: Phizzle colours,
+        #demo-request full-width box like the other fields */
+        .flatpickr-calendar {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        #demo-request /* Keep the page's input styling out of the calendar's month/year header */
+        .flatpickr-calendar input,
+        .flatpickr-calendar select {
+            min-height: 0;
+            padding: 0;
+            border: 0;
+            border-radius: 0;
+            box-shadow: none;
+            background: transparent;
+            font-size: inherit;
+        }
+        .flatpickr-day.selected,
+        .flatpickr-day.selected:hover,
+        .flatpickr-day.selected:focus {
+            background: #30444D;
+            border-color: #30444D;
+        }
+        .flatpickr-day.today {
+            border-color: #929699;
+        }
+        .flatpickr-day.flatpickr-disabled,
+        .flatpickr-day.flatpickr-disabled:hover {
+            color: rgba(53, 53, 53, 0.25);
+        }
+        #demo-request input.flatpickr-input[readonly] {
+            cursor: pointer;
+            background-color: #FFFFFF;
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%236b7280' stroke-width='2' viewBox='0 0 24 24'%3e%3crect x='3' y='4' width='18' height='18' rx='2'/%3e%3cpath d='M16 2v4M8 2v4M3 10h18'/%3e%3c/svg%3e");
+            background-repeat: no-repeat;
+            background-position: right 0.85rem center;
+            padding-right: 2.5rem;
+        }
+        #demo-request .demo-form input.input-error {
+            border-color: #1E283B;
+        }
+        #demo-request /* Work email check: message under the email field */
+        .field-error {
+            display: none;
+            margin-top: 0.4rem;
+            color: #353535; /* Dark Concrete text, Navy bar marks it as an error */
+            font-weight: 600;
+            border-left: 3px solid #1E283B;
+            padding-left: 0.5rem;
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+        #demo-request .field-error.show {
+            display: block;
+        }
+        #demo-request .demo-form input.input-error,
+        #demo-request .demo-form input.input-error:focus {
+            border-color: #1E283B;
+            box-shadow: 0 0 0 3px rgba(30, 40, 59, 0.15);
+        }
+        #demo-request /* Submit Button */
+        .submit-section {
+            text-align: center;
+            margin-top: 0;
+        }
+        #demo-request .submit-btn { /* same look as the page's demo buttons */
+            background: #436C79;
+            color: #F0F4F5;
+            padding: 0.85rem 1.6rem;
+            border: none;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.2s ease;
+            min-width: 200px;
+            min-height: 44px;
+        }
+        #demo-request .submit-btn:hover {
+            background: #30444D;
+            color: #F0F4F5;
+            transform: translateY(-1px);
+        }
+        #demo-request .submit-btn:active {
+            transform: translateY(0);
+        }
+        #demo-request .submit-btn:disabled {
+            background: #929699;
+            cursor: not-allowed;
+            transform: none;
+        }
+        #demo-request /* Success message styling */
+        .success-message {
+            background: #F0F4F5; /* Light Teal */
+            border: 1px solid #007B82; /* Deep Teal: callout */
+            border-left: 4px solid #007B82;
+            color: #30444D; /* Slate Green */
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            text-align: center;
+            display: none;
+        }
+        #demo-request /* Error message styling */
+        .error-message {
+            background: #F0F4F5; /* Light Teal */
+            border: 1px solid #1E283B; /* Navy */
+            border-left: 4px solid #1E283B;
+            color: #353535; /* Dark Concrete */
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            text-align: center;
+            display: none;
+        }
+        #demo-request .form-header h2 { font-size: 2.2rem; font-weight: 600; color: #1E283B; line-height: 1.2; margin-bottom: 0.6rem; }
+        #demo-request .form-header p { font-size: 1.1rem; color: #636669; line-height: 1.6; max-width: 640px; margin: 0 auto; }
+        /* Reassurance line under "Request a 30-Minute Demo": space from the heading, narrower measure */
+        #demo-request .form-header p.form-reassure { font-size: 0.95rem; color: #353535; line-height: 1.5; max-width: 34ch; margin: 0.5rem auto 0; text-wrap: pretty; }
+        .demo-split #demo-request .form-header p.form-reassure { font-size: 0.85rem; }
+        #demo-request .form-section { padding: 2.25rem 2.5rem; }
+        #demo-request .form-header { margin-bottom: 1.75rem; }
+        @media (max-width: 768px) {
+            #demo-request { padding: 3rem 0; }
+            #demo-request .form-container { padding: 0 1rem; }
+            #demo-request .form-section { padding: 1.5rem 1.25rem; }
+            #demo-request .form-header h2 { font-size: 1.7rem; }
+            #demo-request .form-row { grid-template-columns: 1fr; gap: 0.9rem; }
+        }
+        @media (max-width: 480px) {
+            #demo-request .form-container { padding: 0 0.75rem; }
+            #demo-request .submit-btn { width: 100%; min-width: 0; }
+        }
+
+    
+        /* Phones: the three examples sit in one compact card, one row each, so they no longer fill a whole screen */
+        @media (max-width: 700px) {
+            .gap-grid { gap: 0; margin: 2rem 0; background: #FFFFFF; border: 1px solid #E8E6DC; border-top: 4px solid #007B82; border-radius: 12px; box-shadow: 0 4px 16px rgba(30, 40, 59, 0.07); overflow: hidden; }
+            .gap-card { border: 0; border-radius: 0; box-shadow: none; padding: 0.9rem 1.1rem; gap: 0.35rem 0.85rem; }
+            .gap-card + .gap-card { border-top: 1px solid #E8E6DC; }
+            .gap-num { font-size: 0.72rem; }
+            .gap-head { gap: 0.7rem; min-width: 0; }
+            .gap-icon { width: 36px; height: 36px; flex-shrink: 0; }
+            .gap-icon svg { width: 18px; height: 18px; }
+            .gap-card h3 { font-size: 1rem; }
+            .gap-count { font-size: 0.8rem; font-weight: 600; color: #636669; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===================== NAVIGATION (logo only) ===================== -->
+    <nav>
+        <div class="nav-container">
+            <span class="logo">
+                <img src="https://res.cloudinary.com/dqiggfeuq/image/upload/v1757701267/__Phizzle-Logo-WHITE-01_5_hpfhss.svg" alt="Phizzle Logo" style="height: 32px; width: auto; display: block;">
+            </span>
+
+        </div>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="lp-hero">
+        <div class="hero-container">
+            <div class="hero-text-box">
+                <h1>Reduce Instrument Data Gaps behind Data Integrity Warning Letters</h1>
+                <p>Automate instrument data capture so your SOPs rely less on manual file transfers, transcription, and paper printouts.</p>
+                <script>window.phzHero && window.phzHero();</script>
+                <p class="hero-proof"><strong>80% fewer</strong> failure reports at a <span class="nb">top-5 pharma</span>,<br class="proof-br"> across <span class="nb">300+ air particle counters</span> at three sites<sup class="note-ref" style="color:inherit"><a href="#note-4" aria-label="Source note 4">4</a></sup></p>
+                <div class="demo-cta-wrap center on-dark">
+                    <a href="#demo-request" class="demo-cta">Request a 30-Minute Demo</a>
+                    <span class="demo-cta-sub">or <a href="#demo-video" class="video-link">watch the 90-second demo</a></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROBLEM ===================== -->
+    <section class="problem-section">
+        <div class="container">
+            <div class="reveal">
+                <p class="eyebrow">The Problem</p>
+                <h2 class="section-title">SOPs and Training Alone Don’t Fix Instrument Data Gaps</h2>
+                <p class="section-lead">SOPs and training set expectations for instrument data, but they don’t leave an independent record when a result is deleted, overwritten, or changed, by mistake or on purpose.<span style="display: block; height: 0.75em" aria-hidden="true"></span>So far in 2026, 24 of the 88 drug CGMP warning letters mention data integrity.<sup class="note-ref"><a href="#note-1" aria-label="Source note 1">1</a></sup> In seven of the 24, FDA found instrument data deleted, discarded, lost, or changed, including discarded printouts in two. Here are three of them:<sup class="note-ref"><a href="#note-2" aria-label="Source note 2">2</a></sup></p>
+            </div>
+
+            <div class="gap-grid">
+                <div class="gap-card reveal">
+                    <span class="gap-num">FDA warning letter, Aug. 18, 2026</span>
+                    <div class="gap-head">
+                        <div class="gap-icon">
+                            <svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><polyline points="14,3 14,8 19,8"/><path d="M9 15a3 3 0 1 0 1-2.2"/><polyline points="9,11 9,13.5 11.5,13.5"/></svg>
+                        </div>
+                        <h3>Integrity-test reports overwritten after every set of tests</h3>
+                    </div>
+                </div>
+                
+                <div class="gap-card reveal">
+                    <span class="gap-num">FDA warning letter, May 14, 2026</span>
+                    <div class="gap-head">
+                        <div class="gap-icon">
+                            <svg viewBox="0 0 24 24"><polyline points="4,7 20,7"/><path d="M6 7l1 13a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1l1-13"/><path d="M9 7V4h6v3"/><line x1="10" y1="11" x2="10" y2="17"/><line x1="14" y1="11" x2="14" y2="17"/></svg>
+                        </div>
+                        <h3>Meter data deleted automatically when the laptop shuts down</h3>
+                    </div>
+                </div>
+                <div class="gap-card reveal">
+                    <span class="gap-num">FDA warning letter, Apr. 14, 2026</span>
+                    <div class="gap-head">
+                        <div class="gap-icon">
+                            <svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><polyline points="14,3 14,8 19,8"/><line x1="9" y1="14" x2="15" y2="14"/></svg>
+                        </div>
+                        <h3>Deleted gas chromatography sequences found in the recycle bin</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fda-quote reveal">
+                <span class="quote-mark" style="font-family:inherit;font-size:1.6rem;letter-spacing:1px;">What FDA asks for</span>
+                <p>Two recent FDA warning letters asked firms to assess data integrity <em>across their operations</em> and fix the quality system behind the failures, not treat them case by case.<sup class="note-ref"><a href="#note-3" aria-label="Source note 3">3</a></sup></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SOLUTION ===================== -->
+    <section class="solution-section">
+        <div class="container">
+            <div class="solution-grid">
+                <div class="reveal-left">
+                    <p class="eyebrow">The Fix</p>
+                    <h2 class="section-title">Cut Data Handoffs from Instrument QC Workflows</h2>
+                    <p class="section-lead">Phizzle captures instrument files and populates your system of record automatically. It also gives QA an audit trail for each record and a source copy that stays intact even if the local file is deleted or overwritten after export. Your quality unit can make Phizzle part of its remediation plan, alongside training and review. The Phizzle Solution has built-in 21 CFR Part 11 controls and aligns with ALCOA+ data integrity principles.</p>
+                    <div class="demo-cta-wrap">
+                        <a href="#demo-request" class="demo-cta">Request a 30-Minute Demo</a>
+                        <span class="demo-cta-sub">or <a href="#demo-video" class="video-link">watch the 90-second demo</a></span>
+                    </div>
+                </div>
+                <div class="reveal-right">
+                    <img src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_1200,q_auto,f_auto/v1790367427/Laptop-with-UI_1_uyvnye.png" alt="Phizzle Connected Plant interface">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROOF ===================== -->
+    <section class="proof-section">
+        <div class="container">
+            <div class="reveal">
+                <p class="eyebrow">Case Study: Efficiency Results</p>
+                <h2>A Top-5 Pharma Cuts Air Particle Counter Failure Reports by 80% and Saves $1.5 Million a Year in Labor<sup class="note-ref" style="color:inherit"><a href="#note-4" aria-label="Source note 4">4</a></sup></h2>
+            </div>
+
+            <div class="proof-body">
+                <div class="reveal-left">
+                    <h3>The company digitized its QC workflows in three ways:</h3>
+                    <ul class="product-bullet-list">
+                        <li>
+                            <span class="bullet-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            <span class="bullet-text">Replacing second-person LIMS verification with automatic sync</span>
+                        </li>
+                        <li>
+                            <span class="bullet-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            <span class="bullet-text">Moving to electronic review with built-in 21 CFR Part 11 controls</span>
+                        </li>
+                        <li>
+                            <span class="bullet-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            <span class="bullet-text">Cutting form printing, photocopying, and true copy certification</span>
+                        </li>
+                    </ul>
+                    <div class="demo-cta-wrap on-dark proof-cta">
+                        <a href="#demo-request" class="demo-cta">Request a 30-Minute Demo</a>
+                        <span class="demo-cta-sub">or <a href="#demo-video" class="video-link">watch the 90-second demo</a></span>
+                    </div>
+                </div>
+            <div class="stat-grid reveal-right">
+                <div class="stat">
+                    <div class="stat-value">80%</div>
+                    <div class="stat-label">Reduction in air particle counter (APC) failure reports<sup class="note-ref" style="color:inherit"><a href="#note-4" aria-label="Source note 4">4</a></sup></div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">$1.5M</div>
+                    <div class="stat-label">Labor costs saved per year<sup class="note-ref" style="color:inherit"><a href="#note-4" aria-label="Source note 4">4</a></sup></div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">300+</div>
+                    <div class="stat-label">APCs connected</div>
+                </div>
+            </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 3 STEPS ===================== -->
+    <section class="steps-section">
+        <div class="container">
+            <div class="steps-header reveal">
+                <div>
+                    <p class="eyebrow">How It Works</p>
+                    <h2 class="section-title">Three Steps to Automating QC Workflows</h2>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 1 -->
+        <div class="step-band tint">
+            <div class="step-row">
+                <div class="step-media reveal-left">
+                    <div class="inst-panel" role="img" aria-label="Examples of supported instruments: particle counters, balances, microscopes, analyzers, and more">
+                <!-- Row 1 - scrolls left -->
+                <div class="inst-lane">
+                    <div class="inst-row inst-left">
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976020/9310-02_01_2_bm6koj.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976018/3100EthernetOPT_small-2_3_hwcf9m.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976019/CI-154_left_small-2_2_ovhoda.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976021/CI-770-Cut-Out_SM_3_j2eccr.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435975/Lasair-III-wifi-Front_1_hjm82e.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435976/lasair-pro-pic-1_1_rx1s50.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1769099599/b_Apex-P3_1_kzha6i.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435976/p-230712-01005_1_sgra2m.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435980/solair-lighthouse_ushc6o.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435976/Met-One-3400_viflm2.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976020/9310-02_01_2_bm6koj.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976018/3100EthernetOPT_small-2_3_hwcf9m.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976019/CI-154_left_small-2_2_ovhoda.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976021/CI-770-Cut-Out_SM_3_j2eccr.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435975/Lasair-III-wifi-Front_1_hjm82e.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435976/lasair-pro-pic-1_1_rx1s50.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1769099599/b_Apex-P3_1_kzha6i.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435976/p-230712-01005_1_sgra2m.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435980/solair-lighthouse_ushc6o.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435976/Met-One-3400_viflm2.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976020/9310-02_01_2_bm6koj.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976018/3100EthernetOPT_small-2_3_hwcf9m.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976019/CI-154_left_small-2_2_ovhoda.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976021/CI-770-Cut-Out_SM_3_j2eccr.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435975/Lasair-III-wifi-Front_1_hjm82e.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435976/lasair-pro-pic-1_1_rx1s50.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1769099599/b_Apex-P3_1_kzha6i.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435976/p-230712-01005_1_sgra2m.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435980/solair-lighthouse_ushc6o.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766435976/Met-One-3400_viflm2.png"></div>
+                    </div>
+                </div>
+                <!-- Row 2 - scrolls right -->
+                <div class="inst-lane">
+                    <div class="inst-row inst-right">
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976019/30355411_2_urbuti.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976029/mettler-toledo-mr4002a-precision-balance-4200-g-x-0.01-g-internal-calibration-ntep__75427_2_n9rwut.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766534889/sartorius-mce2202s-2s00-0-cubis-ii-precision-balance-2200-g-x-10-mg-no-draft-shield-100-to-240-vac-50-60-hz-3974242_1_gw7xpm.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976019/BCE223-1S-2T_2_rqheoi.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766534882/download_2_1_hbdtuv.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976023/download_5_gunngw.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1774564452/nucleocounter-nc-200-right-600x500_acyh08.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1769101028/Biochemistry-Analyzer-Facing-Front_1_q0vx8t.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/EVG_6200_Series_iu1gte.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/Heidelberg_DWL_66_inespm.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976019/30355411_2_urbuti.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976029/mettler-toledo-mr4002a-precision-balance-4200-g-x-0.01-g-internal-calibration-ntep__75427_2_n9rwut.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766534889/sartorius-mce2202s-2s00-0-cubis-ii-precision-balance-2200-g-x-10-mg-no-draft-shield-100-to-240-vac-50-60-hz-3974242_1_gw7xpm.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976019/BCE223-1S-2T_2_rqheoi.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766534882/download_2_1_hbdtuv.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976023/download_5_gunngw.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1774564452/nucleocounter-nc-200-right-600x500_acyh08.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1769101028/Biochemistry-Analyzer-Facing-Front_1_q0vx8t.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/EVG_6200_Series_iu1gte.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/Heidelberg_DWL_66_inespm.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976019/30355411_2_urbuti.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976029/mettler-toledo-mr4002a-precision-balance-4200-g-x-0.01-g-internal-calibration-ntep__75427_2_n9rwut.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766534889/sartorius-mce2202s-2s00-0-cubis-ii-precision-balance-2200-g-x-10-mg-no-draft-shield-100-to-240-vac-50-60-hz-3974242_1_gw7xpm.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976019/BCE223-1S-2T_2_rqheoi.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1766534882/download_2_1_hbdtuv.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976023/download_5_gunngw.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1774564452/nucleocounter-nc-200-right-600x500_acyh08.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1769101028/Biochemistry-Analyzer-Facing-Front_1_q0vx8t.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/EVG_6200_Series_iu1gte.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/Heidelberg_DWL_66_inespm.png"></div>
+                    </div>
+                </div>
+                <!-- Row 3 - scrolls left -->
+                <div class="inst-lane">
+                    <div class="inst-row inst-left">
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1767893251/EquipmentThumbImage_7441_16536502344775870_qjdsaq.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541924/Agilent_5500_SPM_kvbgzu.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541929/Zeiss_LSM_Series_msnqe8.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541926/Olympus_BX_Series_x2ezhc.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541926/Olympus_CKX53_vbyeml.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541926/Olympus_IX53_zqhlov.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778543756/Olympus_DSX_Series_ujlprh.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778543778/Nikon_SMZ_Series_rkltzo.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541926/Leica_DMI_Series_cvxuck.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541927/Thermo_Talos_Arctica_vejjbz.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1767893251/EquipmentThumbImage_7441_16536502344775870_qjdsaq.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541924/Agilent_5500_SPM_kvbgzu.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541929/Zeiss_LSM_Series_msnqe8.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541926/Olympus_BX_Series_x2ezhc.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541926/Olympus_CKX53_vbyeml.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541926/Olympus_IX53_zqhlov.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778543756/Olympus_DSX_Series_ujlprh.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778543778/Nikon_SMZ_Series_rkltzo.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541926/Leica_DMI_Series_cvxuck.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541927/Thermo_Talos_Arctica_vejjbz.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1767893251/EquipmentThumbImage_7441_16536502344775870_qjdsaq.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541924/Agilent_5500_SPM_kvbgzu.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541929/Zeiss_LSM_Series_msnqe8.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541926/Olympus_BX_Series_x2ezhc.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541926/Olympus_CKX53_vbyeml.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541926/Olympus_IX53_zqhlov.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778543756/Olympus_DSX_Series_ujlprh.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778543778/Nikon_SMZ_Series_rkltzo.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541926/Leica_DMI_Series_cvxuck.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541927/Thermo_Talos_Arctica_vejjbz.png"></div>
+                    </div>
+                </div>
+                <!-- Row 4 - scrolls right -->
+                <div class="inst-lane">
+                    <div class="inst-row inst-right">
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1774560835/orion_pstar2150_pc215_meter-wstand_front_l_fqyw4g.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1767208232/mettler-toledo_seven_excellence_n_2_c7wxmg.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1767901056/mettler_r4_front_l_1_jjpy5y.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/Keithley_4200-SCS_seojil.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541924/AIT_CMT_SR_Series_frzh1u.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541928/Zeiss_Axioscan_7_rorsz5.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/Bruker_DektakXT_tcgxrh.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/Bruker_D8_Series.061_itxqz9.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541924/Bruker_D2_Phaser_2nd_Gen_tabdol.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976019/636216769964211710NV_Original_file_1_1_y79gfp.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1774560835/orion_pstar2150_pc215_meter-wstand_front_l_fqyw4g.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1767208232/mettler-toledo_seven_excellence_n_2_c7wxmg.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1767901056/mettler_r4_front_l_1_jjpy5y.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/Keithley_4200-SCS_seojil.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541924/AIT_CMT_SR_Series_frzh1u.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541928/Zeiss_Axioscan_7_rorsz5.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/Bruker_DektakXT_tcgxrh.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/Bruker_D8_Series.061_itxqz9.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541924/Bruker_D2_Phaser_2nd_Gen_tabdol.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976019/636216769964211710NV_Original_file_1_1_y79gfp.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1774560835/orion_pstar2150_pc215_meter-wstand_front_l_fqyw4g.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1767208232/mettler-toledo_seven_excellence_n_2_c7wxmg.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1767901056/mettler_r4_front_l_1_jjpy5y.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/Keithley_4200-SCS_seojil.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541924/AIT_CMT_SR_Series_frzh1u.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541928/Zeiss_Axioscan_7_rorsz5.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/Bruker_DektakXT_tcgxrh.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541925/Bruker_D8_Series.061_itxqz9.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1778541924/Bruker_D2_Phaser_2nd_Gen_tabdol.png"></div>
+                        <div class="inst-item"><img alt="" decoding="async" data-src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_240,q_auto,f_auto/v1765976019/636216769964211710NV_Original_file_1_1_y79gfp.png"></div>
+                    </div>
+                </div>
+                    </div>
+                </div>
+                <div class="step-copy reveal-right">
+                    <div class="step-label">
+                        <span class="step-badge">1</span>
+                        <h3>Connect Scientific Instruments</h3>
+                    </div>
+                    <p class="step-intro">Connecting a multivendor fleet can mean brittle, IT-maintained drivers and manual file conversions. Phizzle uses one onboarding process, with prebuilt connectors for 411+ instrument models across 43 instrument types.</p>
+                    <ul class="product-bullet-list">
+                        <li>
+                            <span class="bullet-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#F0F4F5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            <span class="bullet-text">Connects with your existing benchtop instruments and workstation PCs via USB, serial, or Ethernet, so you can keep using them instead of replacing them</span>
+                        </li>
+                        <li>
+                            <span class="bullet-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#F0F4F5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            <span class="bullet-text">Isolates instruments from the network, reducing their cybersecurity risk</span>
+                        </li>
+                        <li>
+                            <span class="bullet-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#F0F4F5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            <span class="bullet-text">Saves IT hours on every instrument with a single, standardized architecture</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-band">
+            <div class="step-row reverse">
+                <div class="step-media reveal-right">
+                    <img width="1200" height="799" style="--ar: 1200 / 799" src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_1200,q_auto,f_auto/v1780961547/907985_7cfdae1819e649a99963fc5c96d012e4_mv2_gzn6fk.avif" alt="A gloved lab technician holding the Phizzle Edge Puck connected to a Climet CI-1070 particle counter" loading="lazy">
+                </div>
+                <div class="step-copy reveal-left">
+                    <div class="step-label">
+                        <span class="step-badge">2</span>
+                        <h3>Capture Instrument Results Automatically</h3>
+                    </div>
+                    <p class="step-intro">The Phizzle Edge Puck™ captures each native data file with its metadata at the instrument.</p>
+                    <ul class="product-bullet-list">
+                        <li>
+                            <span class="bullet-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#F0F4F5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            <span class="bullet-text">Automatically checksums every record in transit, so you can show auditors it wasn’t changed between the instrument and your system of record</span>
+                        </li>
+                        <li>
+                            <span class="bullet-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#F0F4F5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            <span class="bullet-text">Shifts your QA team to review by exception, which can replace routine dual-witness checks under your validated procedures</span>
+                        </li>
+                        <li>
+                            <span class="bullet-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#F0F4F5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            <span class="bullet-text">Buffers data on the Edge Puck through power and network outages and syncs it automatically when the connection returns, so results captured during an outage still reach your system of record</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-band tint">
+            <div class="step-row">
+                <div class="step-media reveal-left">
+                    <img width="1200" height="675" style="--ar: 1200 / 675" src="https://res.cloudinary.com/dqiggfeuq/image/upload/w_1200,q_auto,f_auto/v1793400736/Clinical-LIMS_uk1mzu.webp" alt="A lab scientist reviewing sample results in a LIMS on a workstation beside a rack of sample tubes" loading="lazy">
+                </div>
+                <div class="step-copy reveal-right">
+                    <div class="step-label">
+                        <span class="step-badge">3</span>
+                        <h3>Integrate with Systems of Record</h3>
+                    </div>
+                    <p class="step-intro">Phizzle Connected Plant™ writes results directly into your LIMS, MES, or DBMS.</p>
+                    <ul class="product-bullet-list">
+                        <li>
+                            <span class="bullet-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#F0F4F5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            <span class="bullet-text">Cuts transcription and the second-person checks it requires</span>
+                        </li>
+                        <li>
+                            <span class="bullet-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#F0F4F5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            <span class="bullet-text">Encrypts every transfer from the instrument to your system of record, so results are protected while they’re in transit</span>
+                        </li>
+                        <li>
+                            <span class="bullet-icon"><svg viewBox="0 0 12 12"><polyline points="2,6 5,9 10,3" stroke="#F0F4F5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                            <span class="bullet-text">Gives your QA team searchable audit trails across instruments, with version-controlled records and role-based access</span>
+                        </li>
+                    </ul>
+                    <div class="demo-cta-wrap step-cta">
+                        <a href="#demo-request" class="demo-cta">Request a 30-Minute Demo</a>
+                        <span class="demo-cta-sub">or <a href="#demo-video" class="video-link">watch the 90-second demo</a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== DEMO: 90-second video beside the Request a Demo form (bottom of the page) ===================== -->
+    <section class="video-hero" id="demo">
+        <div class="video-container">
+            <p class="vd-eyebrow">90-Second Demo</p>
+            <h2>See How Phizzle Automates Instrument Data Capture for QC</h2>
+            <div class="demo-split">
+                <div class="demo-split-video" id="demo-video">
+                <div class="player">
+                    <video id="demoVideo"
+                           src="https://res.cloudinary.com/dqiggfeuq/video/upload/v1790355286/Connector_Plus_Demo_Marketing_2_mlbor3.mp4"
+                           playsinline controls preload="none">
+                        Your browser doesn't support embedded video.
+                    </video>
+                    <button class="thumb" id="thumb" type="button" aria-label="Play the 90-second demo with sound">
+                        <video id="previewClip"
+                               data-src="https://res.cloudinary.com/dqiggfeuq/video/upload/so_5,eo_10,q_auto/v1790355286/Connector_Plus_Demo_Marketing_2_mlbor3.mp4"
+                               poster="https://res.cloudinary.com/dqiggfeuq/video/upload/so_5/v1790355286/Connector_Plus_Demo_Marketing_2_mlbor3.jpg"
+                               muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+                        <span class="thumb-overlay">
+                            <span class="play-circle"><svg viewBox="0 0 24 24"><polygon points="5,3 21,12 5,21"/></svg></span>
+                            <span class="thumb-label">Play Demo With Sound</span>
+                        </span>
+                    </button>
+                </div>
+                </div>
+                <div class="demo-split-form" id="demo-request">
+                    <div class="form-section">
+                        <div class="form-header">
+                            <h2>Request a 30-Minute Demo</h2>
+                            <p class="form-reassure">We’ll show how Phizzle connects your instruments to your system of record and answer your IT and validation questions. No obligation.</p>
+                        </div>
+                        <!-- Success message (hidden by default) -->
+                        <div id="successMessage" class="success-message">
+                            Thank you for your interest! Your demo request has been submitted successfully. We’ll contact you soon to schedule your personalized demo.
+                        </div>
+                        <!-- Validation / submission error message (hidden by default) -->
+                        <div id="errorMessage" class="error-message" role="alert"></div>
+                        <!-- Copy of every demo request on phizzle.com's own hosting (Netlify Forms). Never shown;
+                             Netlify reads it when the site deploys. -->
+                        <form name="demo-fallback" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true">
+                            <input type="hidden" name="form-name" value="demo-fallback">
+                            <input name="bot-field">
+                            <input name="firstname"><input name="lastname"><input name="company"><input name="email"><input name="phone">
+                            <input name="demo_request_date"><textarea name="message"></textarea><input name="marketing_opt_in">
+                            <input name="page"><input name="submission_id">
+                        </form>
+                        <!-- method/action only matter if the page's code isn't running yet (or at all): the browser then
+                             sends the form to phizzle.com's relay, which forwards it to HubSpot, the Sheet and Netlify. -->
+                        <form class="demo-form" id="demo-form" method="post" action="/.netlify/functions/lead-relay" data-hsforms-ignore="true" data-hs-cf-bound="true">
+                            <input type="hidden" name="formType" value="demo">
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First name<span class="required">*</span></label>
+                                    <input type="text" id="firstName" name="firstName" autocomplete="given-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last name<span class="required">*</span></label>
+                                    <input type="text" id="lastName" name="lastName" autocomplete="family-name" required>
+                                </div>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="email">Work email<span class="required">*</span></label>
+                                <input type="email" pattern="[^\s@]+@[^\s@]+\.[A-Za-z]{2,}" title="Please enter a full email address, such as name@company.com." id="email" name="email" autocomplete="email" inputmode="email" required>
+                                <p class="field-error" id="emailError" role="alert">Please use your work email.</p>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="companyName">Company<span class="required">*</span></label>
+                                <input type="text" id="companyName" name="companyName" autocomplete="organization" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="message">Instruments you want to connect <span class="optional-tag">(optional)</span></label>
+                                <textarea id="message" name="message" autocomplete="off"></textarea>
+                            </div>
+                            <div class="privacy-section">
+                                <div class="consent-text">
+                                    We store and use your information to respond to your request. See our <a href="privacy-policy.html" class="privacy-link" target="_blank" rel="noopener">privacy policy</a>.
+                                </div>
+                            </div>
+                            <div class="submit-section">
+                                <button type="submit" class="submit-btn" id="submitBtn">Request a 30-Minute Demo</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== NOTES ===================== -->
+    <section class="endnotes">
+        <div class="container">
+            <details class="notes-toggle" id="notes">
+            <summary><h2>Notes</h2><span class="notes-hint">Show sources</span></summary>
+            <ol>
+                <li id="note-1">Phizzle analysis of FDA’s warning letter database (<a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters">FDA Warning Letters</a>), accessed November 5, 2026. CGMP letters are warning letters with “CGMP” in the subject line, excluding food, dietary supplement, device, tobacco, and veterinary letters, counted by issue year from January 2021. In 2021–2025, 72 of 431 such letters used the phrase “data integrity” (17%); in 2026, 24 of 88 (27%). 2026 is partial: letters issued in 2026 and posted through November 5, 2026. Counts track use of the phrase, not a formal FDA finding category.</li>
+                <li id="note-2">FDA warning letters issued in 2026: September 18, original pH meter and balance printouts discarded in shred bins (<a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/curia-new-york-inc-728790-09182026">fda.gov</a>); August 18, integrity-test data overwritten after every set of tests (<a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/reliance-life-sciences-private-limited-730801-08182026">fda.gov</a>); June 2, out-of-specification result removed from an infrared instrument report (<a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/zydus-lifesciences-limited-722576-06022026">fda.gov</a>); May 22, chromatography data “discarded or lost” from its GC computer (<a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/laboratorios-jaloma-sa-de-cv-725939-05222026">fda.gov</a>); May 14, meter data automatically deleted when the laptop shuts down (<a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/gc-america-inc-727602-05142026">fda.gov</a>); April 14, deleted gas chromatography sequences in the recycle bin (<a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ava-inc-721180-04142026">fda.gov</a>); and March 3, torn records, including chromatographic results, in garbage bags (<a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/tentamus-india-private-limited-720463-03032026">fda.gov</a>).</li>
+                <li id="note-3">FDA warning letters issued June 22, 2026 (CBER 26-728681, <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/genzyme-ireland-limited-728681-06222026">fda.gov</a>) and July 24, 2026 (728828, <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/dabur-india-limited-728828-07242026">fda.gov</a>). The first asked the firm for an assessment of data integrity deficiencies across its operations and for systemic corrective actions; the second asked for an assessment of the extent of the firm’s data integrity deficiencies and a global corrective and preventive action plan. The first also faulted responses that did not address the underlying quality unit failure; the second faulted corrective actions that treated the breaches as isolated procedural gaps.</li>
+                <li id="note-4">Phizzle customer case study, one top-5 pharma customer with 300+ air particle counters at three sites (<a href="https://phizzle.com/apc-case-study">phizzle.com/apc-case-study</a>). The $1.5 million is labor savings, about $4,800 per instrument a year. The customer can’t be named, and the baseline, measurement period, and definition of a failure report aren’t published.</li>
+            </ol>
+            </details>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER (copyright + legal only) ===================== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Phizzle. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-of-use.html">Terms of Use</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* ---------- Source notes: hidden until opened; the 1 and 2 markers open them ---------- */
+        document.querySelectorAll('.note-ref a').forEach(a => {
+            a.addEventListener('click', (e) => {
+                e.preventDefault();
+                const notes = document.getElementById('notes');
+                notes.open = true;
+                const target = document.querySelector(a.getAttribute('href'));
+                target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            });
+        });
+
+        /* ---------- Demo button tracking ---------- */
+        document.querySelectorAll('.demo-cta').forEach((btn, i) => {
+            btn.addEventListener('click', () => {
+                if (typeof gtag === 'function') gtag('event', 'demo_request_click', { page: 'data-integrity', position: i + 1 });
+                // Put the cursor in the first field once the page has scrolled to the form
+                setTimeout(() => { const f = document.getElementById('firstName'); if (f) f.focus({ preventScroll: true }); }, 700);
+            });
+        });
+        document.querySelectorAll('a.video-link').forEach((link, i) => {
+            link.addEventListener('click', () => {
+                if (typeof gtag === 'function') gtag('event', 'demo_video_click', { page: 'data-integrity', position: i + 1 });
+                if (window.posthog && typeof window.posthog.capture === 'function') window.posthog.capture('video_link_clicked', { page: '/qa', variant: window.phzHeadlineVariant || 'control' });
+            });
+        });
+
+
+        /* Instrument carousel: Safari never lazy-loads images that start hidden inside a moving strip,
+           so load them all together when the carousel comes near the screen. */
+        (function () {
+            var panel = document.querySelector('.inst-panel');
+            if (!panel) return;
+            var load = function () { panel.querySelectorAll('img[data-src]').forEach(function (img) { img.src = img.dataset.src; img.removeAttribute('data-src'); }); };
+            if (!('IntersectionObserver' in window)) return load();
+            var io = new IntersectionObserver(function (entries) { if (entries.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); } }, { rootMargin: '800px 0px' });
+            io.observe(panel);
+        })();
+
+        /* ---------- Embedded 90-second demo (from demo-video.html) ---------- */
+        const video = document.getElementById('demoVideo');
+        const PAGE = 'data-integrity';
+        function track(name, params) {
+            if (typeof gtag === 'function') gtag('event', name, Object.assign({ page: PAGE }, params || {}));
+        }
+        // Headline test: count clicks on every "Request a 30-Minute Demo" button
+        function phCapture(name, props) {
+            if (window.posthog && typeof window.posthog.capture === 'function') {
+                window.posthog.capture(name, Object.assign({ page: '/qa', variant: window.phzHeadlineVariant || 'control' }, props || {}));
+            }
+        }
+        document.querySelectorAll('a.demo-cta').forEach(function (btn) {
+            var section = btn.closest('section');
+            btn.addEventListener('click', function () {
+                phCapture('cta_clicked', { location: section ? (section.id || section.className.split(' ')[0]) : 'page' });
+            });
+        });
+        const thumb = document.getElementById('thumb');
+        const preview = document.getElementById('previewClip');
+        // Load the looping preview only when the demo section comes near, so the top of the page stays fast
+        const startPreview = () => {
+            if (!preview.src) preview.src = preview.dataset.src;
+            const pv = preview.play(); if (pv && pv.catch) pv.catch(() => {});
+        };
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                if (entries.some(e => e.isIntersecting)) { startPreview(); io.disconnect(); }
+            }, { rootMargin: '400px 0px' });
+            io.observe(thumb);
+        } else { startPreview(); }
+
+        thumb.addEventListener('click', () => {
+            preview.pause();
+            thumb.classList.add('hidden');
+            video.classList.add('active');
+            video.muted = false;
+            video.play().catch(() => {});
+            track('demo_thumbnail_click');
+        });
+
+        let started = false;
+        const marks = { 25: false, 50: false, 75: false };
+        video.addEventListener('play', () => { if (!started) { started = true; track('demo_video_start'); } });
+        video.addEventListener('timeupdate', () => {
+            if (!video.duration) return;
+            const pct = (video.currentTime / video.duration) * 100;
+            [25, 50, 75].forEach(m => { if (!marks[m] && pct >= m) { marks[m] = true; track('demo_video_progress', { percent: m }); } });
+        });
+        // When the video ends, bring the visitor to the demo request form
+        video.addEventListener('ended', () => {
+            track('demo_video_complete');
+            const goToForm = () => {
+                const form = document.getElementById('demo-request');
+                form.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                setTimeout(() => document.getElementById('firstName').focus({ preventScroll: true }), 800);
+                track('demo_scroll_to_form');
+            };
+            // Leave full screen first, or the scroll happens behind it
+            if (document.fullscreenElement && document.exitFullscreen) {
+                document.exitFullscreen().then(goToForm, goToForm);
+            } else if (document.webkitFullscreenElement && document.webkitExitFullscreen) {
+                document.webkitExitFullscreen(); setTimeout(goToForm, 300);
+            } else {
+                goToForm();
+            }
+        });
+
+
+        // --- Demo form validation helpers -------------------------------
+        const demoForm = document.getElementById('demo-form');
+        const demoErrorBox = document.getElementById('errorMessage');
+
+        function showDemoError(msg) {
+            demoErrorBox.textContent = msg;
+            demoErrorBox.style.display = 'block';
+            demoErrorBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        function hideDemoError() {
+            demoErrorBox.style.display = 'none';
+            demoErrorBox.textContent = '';
+        }
+        // Highlight empty required fields as soon as the browser blocks a submit
+        demoForm.addEventListener('invalid', function() {
+            demoForm.classList.add('show-errors');
+        }, true);
+        // Clear the red state on a field once the visitor fills it in
+        demoForm.addEventListener('input', function(e) {
+            // validity.valid checks without firing an "invalid" event (which would turn every empty field red)
+            if (e.target.validity && e.target.validity.valid) {
+                hideDemoError();
+            }
+        });
+
+        // ================= Work email only =================
+        // Same list as the get-in-touch page. Consumer email services are blocked with any
+        // country ending (gmail.com, yahoo.com.br, hotmail.co.uk...).
+        const PERSONAL_EMAIL_PROVIDERS = [
+            'gmail', 'googlemail', 'yahoo', 'ymail', 'rocketmail', 'hotmail', 'outlook',
+            'live', 'msn', 'aol', 'icloud', 'protonmail', 'gmx', 'yandex', 'zohomail',
+            'tutanota', 'qq', '163', '126'
+        ];
+        // Exact personal domains. Internet providers are listed by their consumer domain only,
+        // so employees of AT&T (att.com), Verizon (verizon.com), Comcast and others can still use their work email.
+        const PERSONAL_EMAIL_DOMAINS = [
+            'me.com', 'mac.com', 'aim.com', 'mail.com', 'mail.ru', 'proton.me', 'pm.me', 'hey.com',
+            'fastmail.com', 'att.net', 'sbcglobal.net', 'bellsouth.net', 'verizon.net', 'comcast.net',
+            'cox.net', 'charter.net', 'earthlink.net', 'juno.com', 'naver.com',
+            'uol.com.br', 'bol.com.br', 'terra.com.br', 'ig.com.br'
+        ];
+        const PERSONAL_EMAIL_PATTERN = new RegExp(
+            '@(?:(?:' + PERSONAL_EMAIL_PROVIDERS.join('|') + ')(?:\\.[a-z]{2,3}(?:\\.[a-z]{2})?)?|' +
+            PERSONAL_EMAIL_DOMAINS.map(d => d.replace(/\./g, '\\.')).join('|') + ')$', 'i');
+        const PERSONAL_EMAIL_MESSAGE = 'Please use your work email.';
+
+        function isPersonalEmail(value) {
+            return PERSONAL_EMAIL_PATTERN.test(String(value || '').trim());
+        }
+
+        const workEmailInput = document.getElementById('email');
+        const workEmailError = document.getElementById('emailError');
+        // Checks while typing: blocks the form and shows the message under the field
+        function checkWorkEmail() {
+            const personal = isPersonalEmail(workEmailInput.value);
+            workEmailInput.setCustomValidity(personal ? PERSONAL_EMAIL_MESSAGE : '');
+            workEmailError.classList.toggle('show', personal);
+            workEmailInput.classList.toggle('input-error', personal);
+            return !personal;
+        }
+        // A personal email already has its message under the field, so skip the browser's pop-up bubble
+        workEmailInput.addEventListener('invalid', function (e) {
+            if (isPersonalEmail(workEmailInput.value)) {
+                e.preventDefault();
+                hideDemoError(); // the message under the field is enough
+                setTimeout(() => {
+                    workEmailInput.focus();
+                    workEmailInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }, 0);
+            }
+        });
+        workEmailInput.addEventListener('input', checkWorkEmail);
+        workEmailInput.addEventListener('change', checkWorkEmail);
+        checkWorkEmail(); // in case the browser restored a value
+
+
+        // ================= Demo form: lead capture =================
+        // Same safety net as the get-in-touch page. Every request is saved to the backup Google
+        // Sheet and to Netlify Forms first, then sent straight to HubSpot. If the visitor's network
+        // blocks HubSpot or Google, phizzle.com's relay sends it on instead. "Thank you" only
+        // shows once the request is safely captured.
+        const HUBSPOT_PORTAL_ID = '8070371';
+        const DEMO_FORM_ID = '48fc0c12-f623-426c-8359-9c023bbb0832';
+        const DEMO_FORM_NAME = 'Request a Demo';
+        const SALES_EMAIL = 'sales@phizzle.com';
+        const BACKUP_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfLG4keTbK34yn_DIKp8uD4hLb34dcjYQXczEptqzNLSg0GDw/formResponse';
+        const BACKUP_FORM_FIELDS = {
+            form: 'entry.516863202',
+            hubspot: 'entry.1581862950',
+            firstname: 'entry.1323290399',
+            lastname: 'entry.953833378',
+            email: 'entry.2060112685',
+            company: 'entry.102944365',
+            phone: 'entry.580761313',
+            message: 'entry.1502109527',
+            marketing_opt_in: 'entry.2012500422',
+            page: 'entry.1260589540',
+            id: 'entry.392642089'
+        };
+        const RELAY_URL = '/.netlify/functions/lead-relay';
+
+        function newSubmissionId() {
+            return Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+        }
+
+        // HubSpot tracking cookie, so a submission links to the visitor's earlier page views
+        function getHubspotCookie() {
+            const match = document.cookie.match(/(?:^|;\s*)hubspotutk=([^;]+)/);
+            return match ? decodeURIComponent(match[1]) : undefined;
+        }
+
+        async function fetchWithTimeout(url, options, ms) {
+            const controller = new AbortController();
+            const timer = setTimeout(() => controller.abort(), ms || 15000);
+            try {
+                return await fetch(url, Object.assign({}, options, { signal: controller.signal }));
+            } finally {
+                clearTimeout(timer);
+            }
+        }
+
+        // The backup Sheet has no demo date column, so the date goes at the top of the message
+        function backupMessage(fieldMap) {
+            const date = fieldMap.demo_request_date ? 'Requested demo date: ' + fieldMap.demo_request_date : '';
+            return [date, fieldMap.message || ''].filter(Boolean).join('\n\n');
+        }
+
+        // Copy to the backup Google Form (feeds the backup Sheet). Google doesn't let the page read
+        // the reply, so this returns true when the request was sent without a network error.
+        async function saveToBackup(values, timeoutMs) {
+            const body = new URLSearchParams();
+            Object.keys(BACKUP_FORM_FIELDS).forEach(key => {
+                if (values[key] !== undefined && values[key] !== '') {
+                    body.append(BACKUP_FORM_FIELDS[key], String(values[key]).slice(0, 5000));
+                }
+            });
+            try {
+                await fetchWithTimeout(BACKUP_FORM_URL, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    keepalive: true,
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: body.toString()
+                }, timeoutMs || 15000);
+                return true;
+            } catch (error) {
+                console.error('Backup save failed:', error);
+                return false;
+            }
+        }
+
+        // Copy in Netlify Forms on phizzle.com (doesn't depend on Google or HubSpot)
+        async function saveToNetlifyForms(id, fieldMap) {
+            const body = new URLSearchParams({ 'form-name': 'demo-fallback' });
+            ['firstname', 'lastname', 'company', 'email', 'phone', 'demo_request_date', 'message']
+                .forEach(k => body.append(k, String(fieldMap[k] || '').slice(0, 5000)));
+            body.append('marketing_opt_in', fieldMap.marketing_opt_in || 'false');
+            body.append('page', window.location.href);
+            body.append('submission_id', id);
+            try {
+                const response = await fetchWithTimeout('/', {
+                    method: 'POST',
+                    keepalive: true,
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: body.toString()
+                }, 15000);
+                return response.ok;
+            } catch (error) {
+                console.error('Netlify Forms save failed:', error);
+                return false;
+            }
+        }
+
+        // Straight to HubSpot. Returns { ok, detail } with HubSpot's actual answer.
+        async function sendToHubSpot(fields) {
+            const context = { pageUri: window.location.href, pageName: document.title };
+            const hutk = getHubspotCookie();
+            if (hutk) context.hutk = hutk;
+            try {
+                const response = await fetchWithTimeout(
+                    'https://api.hsforms.com/submissions/v3/integration/submit/' + HUBSPOT_PORTAL_ID + '/' + DEMO_FORM_ID,
+                    { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ fields: fields, context: context }) },
+                    15000
+                );
+                const data = await response.json().catch(() => ({}));
+                if (response.ok) return { ok: true, detail: 'accepted' };
+                const reasons = (data.errors || []).map(err => err.message).join(' | ');
+                return { ok: false, detail: 'rejected (' + response.status + '): ' + (reasons || data.message || 'no details') };
+            } catch (error) {
+                return { ok: false, detail: 'could not reach HubSpot: ' + error };
+            }
+        }
+
+        // Last resort when this network blocks HubSpot or Google: phizzle.com forwards it
+        async function sendToRelay(payload) {
+            try {
+                const response = await fetchWithTimeout(RELAY_URL, {
+                    method: 'POST',
+                    keepalive: true,
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                }, 20000);
+                if (!response.ok) return null;
+                return await response.json();
+            } catch (error) {
+                console.error('Relay failed:', error);
+                return null;
+            }
+        }
+
+        async function submitDemoRequest(fields) {
+            const id = newSubmissionId();
+            const fieldMap = {};
+            fields.forEach(f => { fieldMap[f.name] = f.value; });
+            const backupValues = Object.assign({}, fieldMap, {
+                message: backupMessage(fieldMap),
+                form: DEMO_FORM_NAME,
+                page: window.location.href,
+                id: id
+            });
+
+            // 1. Two copies first, at the same time: the backup Sheet (marked "pending" until
+            //    HubSpot answers) and Netlify Forms
+            const saves = await Promise.all([
+                saveToBackup(Object.assign({}, backupValues, { hubspot: 'pending' }), 6000),
+                saveToNetlifyForms(id, fieldMap)
+            ]);
+            const backupSaved = saves[0];
+            const netlifySaved = saves[1];
+
+            // 2. HubSpot
+            let hubspot = await sendToHubSpot(fields);
+            if (!hubspot.ok) console.error('HubSpot did not accept the demo request:', hubspot.detail);
+
+            // 2b. HubSpot or Google blocked on this network: send through phizzle.com instead
+            const hubspotUnreachable = !hubspot.ok && /could not reach HubSpot/.test(hubspot.detail);
+            if (!backupSaved || hubspotUnreachable) {
+                const relay = await sendToRelay({
+                    id: id,
+                    formId: DEMO_FORM_ID,
+                    form: DEMO_FORM_NAME,
+                    fields: fields,
+                    page: window.location.href,
+                    pageName: document.title,
+                    hutk: getHubspotCookie(),
+                    hubspotAlreadyAccepted: hubspot.ok,
+                    needBackup: !backupSaved
+                });
+                if (relay && hubspotUnreachable && relay.hubspot) hubspot = relay.hubspot;
+            }
+
+            // 3. HubSpot's answer, matched to the pending backup row by submission ID. The alert
+            //    script then emails the team (or resends to HubSpot after 5 minutes if this never arrives).
+            saveToBackup({ id: id, form: DEMO_FORM_NAME + ' (result)', hubspot: hubspot.ok ? 'accepted' : hubspot.detail, page: window.location.href });
+
+            // Received = HubSpot confirmed it, or Netlify saved it and HubSpot wasn't refusing the
+            // details themselves (a 4xx rejection means the visitor needs to fix something).
+            const hubspotRefused = !hubspot.ok && /rejected \(4\d\d\)/.test(hubspot.detail);
+            const received = hubspot.ok || (netlifySaved && !hubspotRefused);
+            if (received && window.posthog && typeof window.posthog.capture === 'function') {
+                window.posthog.capture('demo_requested', { page: '/qa', variant: window.phzHeadlineVariant || 'control' });
+            }
+            if (received && typeof gtag === 'function') {
+                gtag('event', 'form_submit', {
+                    form_id: 'demo-form',
+                    form_location: 'data-integrity page',
+                    form_name: DEMO_FORM_NAME,
+                    page_path: window.location.pathname,
+                    hubspot_accepted: hubspot.ok,
+                    backup_saved: backupSaved
+                });
+            }
+            return { received: received, hubspot: hubspot };
+        }
+        // ============================================================
+
+        demoForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+
+            // Collect all form field values
+            const firstName = e.target.querySelector('input[name="firstName"]').value.trim();
+            const lastName = e.target.querySelector('input[name="lastName"]').value.trim();
+            const email = e.target.querySelector('input[name="email"]').value.trim();
+            const company = e.target.querySelector('input[name="companyName"]').value.trim();
+            const message = e.target.querySelector('textarea[name="message"]').value.trim();
+            const submitBtn = e.target.querySelector('button[type="submit"]');
+
+            // Validate the required fields (the instruments list is optional)
+            if (!firstName || !lastName || !email) {
+                demoForm.classList.add('show-errors');
+                showDemoError('Please complete all required fields before submitting.');
+                // Focus the first empty field so the visitor knows where to go
+                const firstEmpty = Array.from(
+                    e.target.querySelectorAll('input[required], textarea[required]')
+                ).find(field => !field.value.trim());
+                if (firstEmpty) firstEmpty.focus();
+                return;
+            }
+
+            // Work email only
+            if (!checkWorkEmail()) {
+                hideDemoError(); // the message under the field is enough
+                workEmailInput.focus();
+                workEmailInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                return;
+            }
+
+            // Belt-and-braces: catch format problems (e.g. malformed email)
+            if (!e.target.checkValidity()) {
+                demoForm.classList.add('show-errors');
+                showDemoError('Please check the highlighted fields and try again.');
+                e.target.reportValidity();
+                return;
+            }
+
+            hideDemoError();
+
+            // Disable button during submission
+            submitBtn.textContent = 'Submitting...';
+            submitBtn.disabled = true;
+
+            // Prepare fields array — required values are guaranteed present at this point
+            const fields = [
+                { name: "firstname", value: firstName },
+                { name: "lastname", value: lastName },
+                { name: "email", value: email },
+                { name: "company", value: company },
+                { name: "hs_lead_status", value: "NEW" },
+                { name: "lifecyclestage", value: "lead" }
+            ];
+
+            // Optional fields
+            if (message) fields.push({ name: "message", value: message });
+
+            // Sent without reCAPTCHA: if Google's reCAPTCHA is blocked or slow, the request still goes through
+            submitDemoRequest(fields)
+                .then(outcome => {
+                    if (outcome.received) {
+                        // Show success message
+                        document.getElementById('successMessage').style.display = 'block';
+                        submitBtn.textContent = 'Thank You!';
+                        e.target.reset();
+                        demoForm.classList.remove('show-errors');
+                        document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        setTimeout(() => {
+                            submitBtn.textContent = 'Request a 30-Minute Demo';
+                            submitBtn.disabled = false;
+                        }, 3000);
+                        return;
+                    }
+                    // Not confirmed: say so honestly and keep what they typed
+                    // (a backup copy was still sent, and the team gets an alert email)
+                    showDemoError('Sorry, we couldn\'t confirm your request went through. Please try again, or email us at ' + SALES_EMAIL + '.');
+                    submitBtn.textContent = 'Request a 30-Minute Demo';
+                    submitBtn.disabled = false;
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    showDemoError('Sorry, we couldn\'t confirm your request went through. Please try again, or email us at ' + SALES_EMAIL + '.');
+                    submitBtn.textContent = 'Request a 30-Minute Demo';
+                    submitBtn.disabled = false;
+                });
+        });
+
+    </script>
+</body>
+</html>
